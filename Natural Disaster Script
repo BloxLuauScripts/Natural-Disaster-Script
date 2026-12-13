@@ -2960,43 +2960,20 @@ local btn = script.Parent
 if not player or not btn or not btn:IsA("GuiButton") then return end
 btn.Active = true
 
-local function getRoots()
-	local roots = {}
-	local ok, hui = pcall(function()
-		return gethui and gethui()
-	end)
-	if ok and hui then
-		table.insert(roots, hui)
-	end
-	local pg = player:FindFirstChild("PlayerGui") or player:WaitForChild("PlayerGui", 5)
-	if pg then
-		table.insert(roots, pg)
-	end
-	return roots
-end
+local gui = btn:FindFirstAncestorOfClass("ScreenGui")
+if not gui then return end
 
-local function findByName(name)
-	for _, root in ipairs(getRoots()) do
-		local found = root:FindFirstChild(name, true)
-		if found and found:IsA("GuiObject") then
-			return found
-		end
-	end
-	return nil
-end
-
-local menuFrame = findByName(NOME_MENU)
+local menuFrame = gui:FindFirstChild(NOME_MENU, true)
 if not menuFrame then
 	local start = os.clock()
 	repeat
-		menuFrame = findByName(NOME_MENU)
+		menuFrame = gui:FindFirstChild(NOME_MENU, true)
 		if not menuFrame then task.wait(0.1) end
 	until menuFrame or (os.clock() - start) >= 5
 end
 
-if not menuFrame then return end
+if not menuFrame or not menuFrame:IsA("GuiObject") then return end
 
-local gui = btn:FindFirstAncestorOfClass("ScreenGui")
 local savedVisibility = {}
 
 local function isProtected(obj)
@@ -3010,7 +2987,7 @@ local function isProtected(obj)
 		return true
 	end
 	local ancestor = obj.Parent
-	while ancestor do
+	while ancestor and ancestor ~= gui do
 		if ancestor.Name == NOME_TOPBAR then
 			return true
 		end
@@ -3019,21 +2996,19 @@ local function isProtected(obj)
 	return false
 end
 
-local function hideOtherGuiObjects()
+local function hideOtherInScreenGui()
 	table.clear(savedVisibility)
-	for _, root in ipairs(getRoots()) do
-		for _, desc in ipairs(root:GetDescendants()) do
-			if desc:IsA("GuiObject") and not isProtected(desc) then
-				if desc.Visible then
-					savedVisibility[desc] = true
-					desc.Visible = false
-				end
+	for _, desc in ipairs(gui:GetDescendants()) do
+		if desc:IsA("GuiObject") and not isProtected(desc) then
+			if desc.Visible then
+				savedVisibility[desc] = true
+				desc.Visible = false
 			end
 		end
 	end
 end
 
-local function restoreOtherGuiObjects()
+local function restoreOtherInScreenGui()
 	for obj, wasVisible in pairs(savedVisibility) do
 		if wasVisible and obj and obj.Parent and obj:IsA("GuiObject") then
 			obj.Visible = true
@@ -3044,11 +3019,11 @@ end
 
 local function setMenuState(abrir)
 	if abrir then
-		hideOtherGuiObjects()
+		hideOtherInScreenGui()
 		menuFrame.Visible = true
 	else
 		menuFrame.Visible = false
-		restoreOtherGuiObjects()
+		restoreOtherInScreenGui()
 	end
 end
 
@@ -3081,7 +3056,7 @@ UserInputService.InputChanged:Connect(function(input)
 		moveu = true
 	end
 
-	local telaSize = (gui and gui.AbsoluteSize) or (workspace.CurrentCamera and workspace.CurrentCamera.ViewportSize) or Vector2.new(1920, 1080)
+	local telaSize = gui.AbsoluteSize
 	local x = math.clamp(inicioPos.X.Offset + delta.X, 0, math.max(telaSize.X - btn.AbsoluteSize.X, 0))
 	local y = math.clamp(inicioPos.Y.Offset + delta.Y, 0, math.max(telaSize.Y - btn.AbsoluteSize.Y, 0))
 	btn.Position = UDim2.fromOffset(x, y)
