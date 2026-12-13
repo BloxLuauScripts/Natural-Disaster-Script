@@ -195,6 +195,7 @@ obj_27.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_27.BorderSizePixel = 0
 obj_27.Position = UDim2.new(0.18438184261322021, 0, 0.14885495603084564, 0)
 obj_27.Size = UDim2.new(0, 370, 0, 222)
+obj_27.Visible = false
 obj_27.Name = "Main"
 obj_27.Parent = obj_26
 local obj_28 = Instance.new("TextLabel")
@@ -286,7 +287,7 @@ obj_41.BorderSizePixel = 0
 obj_41.Position = UDim2.new(-0.03305784985423088, 0, 0.4864864945411682, 0)
 obj_41.Size = UDim2.new(0, 330, 0, 30)
 obj_41.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_41.Text = "Fly"
+obj_41.Text = "Fly (Click to Disable and enable)"
 obj_41.TextColor3 = Color3.fromRGB(90, 0, 0)
 obj_41.TextScaled = true
 obj_41.TextSize = 14
@@ -535,7 +536,7 @@ obj_81.TextColor3 = Color3.fromRGB(90, 0, 0)
 obj_81.TextScaled = true
 obj_81.TextSize = 14
 obj_81.TextWrapped = true
-obj_81.Name = "Destroy GUI"
+obj_81.Name = "TELEKINESIS"
 obj_81.Parent = obj_79
 local obj_82 = Instance.new("UICorner")
 obj_82.CornerRadius = UDim.new(0, 5)
@@ -564,7 +565,7 @@ obj_87.TextColor3 = Color3.fromRGB(90, 0, 0)
 obj_87.TextScaled = true
 obj_87.TextSize = 14
 obj_87.TextWrapped = true
-obj_87.Name = "AutoExecute"
+obj_87.Name = "TpTool"
 obj_87.Parent = obj_79
 local obj_88 = Instance.new("UICorner")
 obj_88.CornerRadius = UDim.new(0, 5)
@@ -582,178 +583,176 @@ local obj_91 = Instance.new("LocalScript")
 obj_91.Parent = obj_90
 local obj_92 = Instance.new("LocalScript")
 obj_92.Parent = obj_87
-local obj_93 = Instance.new("LocalScript")
-obj_93.Name = "ToolsManager"
-obj_93.Parent = obj_79
+local obj_93 = Instance.new("Frame")
+obj_93.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+obj_93.BackgroundTransparency = 1
+obj_93.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_93.BorderSizePixel = 0
+obj_93.Position = UDim2.new(0.18438178300857544, 0, 0.17175573110580444, 0)
+obj_93.Size = UDim2.new(0, 374, 0, 217)
+obj_93.Visible = false
+obj_93.Name = "Teleport"
+obj_93.Parent = obj_26
 local obj_94 = Instance.new("Frame")
 obj_94.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 obj_94.BackgroundTransparency = 1
 obj_94.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_94.BorderSizePixel = 0
-obj_94.Position = UDim2.new(0.18438178300857544, 0, 0.17175573110580444, 0)
-obj_94.Size = UDim2.new(0, 374, 0, 217)
-obj_94.Visible = false
-obj_94.Name = "Teleport"
-obj_94.Parent = obj_26
-local obj_95 = Instance.new("Frame")
-obj_95.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-obj_95.BackgroundTransparency = 1
+obj_94.Position = UDim2.new(0.06951871514320374, 0, 0.1632499098777771, 0)
+obj_94.Size = UDim2.new(0, 370, 0, 180)
+obj_94.Parent = obj_93
+local obj_95 = Instance.new("TextButton")
+obj_95.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 obj_95.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_95.BorderSizePixel = 0
-obj_95.Position = UDim2.new(0.06951871514320374, 0, 0.1632499098777771, 0)
-obj_95.Size = UDim2.new(0, 370, 0, 180)
+obj_95.Size = UDim2.new(0, 319, 0, 30)
+obj_95.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_95.Text = "Teleport to arena"
+obj_95.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_95.TextScaled = true
+obj_95.TextSize = 14
+obj_95.TextWrapped = true
+obj_95.Name = "Teleport to arena"
 obj_95.Parent = obj_94
-local obj_96 = Instance.new("TextButton")
-obj_96.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_96.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_96.BorderSizePixel = 0
-obj_96.Size = UDim2.new(0, 319, 0, 30)
-obj_96.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_96.Text = "Teleport to arena"
-obj_96.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_96.TextScaled = true
-obj_96.TextSize = 14
-obj_96.TextWrapped = true
-obj_96.Name = "Teleport to arena"
+local obj_96 = Instance.new("UICorner")
+obj_96.CornerRadius = UDim.new(0, 5)
 obj_96.Parent = obj_95
-local obj_97 = Instance.new("UICorner")
-obj_97.CornerRadius = UDim.new(0, 5)
-obj_97.Parent = obj_96
-local obj_98 = Instance.new("UIStroke")
-obj_98.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_98.Color = Color3.fromRGB(255, 255, 255)
-obj_98.Thickness = 4
-obj_98.Parent = obj_96
-local obj_99 = Instance.new("UIGradient")
-obj_99.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_99.Rotation = -50
+local obj_97 = Instance.new("UIStroke")
+obj_97.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_97.Color = Color3.fromRGB(255, 255, 255)
+obj_97.Thickness = 4
+obj_97.Parent = obj_95
+local obj_98 = Instance.new("UIGradient")
+obj_98.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_98.Rotation = -50
+obj_98.Parent = obj_97
+local obj_99 = Instance.new("LocalScript")
 obj_99.Parent = obj_98
-local obj_100 = Instance.new("LocalScript")
-obj_100.Parent = obj_99
-local obj_101 = Instance.new("UIListLayout")
-obj_101.Padding = UDim.new(0, 15)
-obj_101.SortOrder = Enum.SortOrder.LayoutOrder
-obj_101.Parent = obj_95
-local obj_102 = Instance.new("TextButton")
-obj_102.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_102.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_102.BorderSizePixel = 0
-obj_102.Position = UDim2.new(0, 0, 0.25, 0)
-obj_102.Size = UDim2.new(0, 319, 0, 30)
-obj_102.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_102.Text = "Teleport to lobby"
-obj_102.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_102.TextScaled = true
-obj_102.TextSize = 14
-obj_102.TextWrapped = true
-obj_102.Name = "Teleport to lobby"
-obj_102.Parent = obj_95
-local obj_103 = Instance.new("UICorner")
-obj_103.CornerRadius = UDim.new(0, 5)
-obj_103.Parent = obj_102
-local obj_104 = Instance.new("UIStroke")
-obj_104.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_104.Color = Color3.fromRGB(255, 255, 255)
-obj_104.Thickness = 4
-obj_104.Parent = obj_102
-local obj_105 = Instance.new("UIGradient")
-obj_105.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_105.Rotation = -50
+local obj_100 = Instance.new("UIListLayout")
+obj_100.Padding = UDim.new(0, 15)
+obj_100.SortOrder = Enum.SortOrder.LayoutOrder
+obj_100.Parent = obj_94
+local obj_101 = Instance.new("TextButton")
+obj_101.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_101.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_101.BorderSizePixel = 0
+obj_101.Position = UDim2.new(0, 0, 0.25, 0)
+obj_101.Size = UDim2.new(0, 319, 0, 30)
+obj_101.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_101.Text = "Teleport to lobby"
+obj_101.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_101.TextScaled = true
+obj_101.TextSize = 14
+obj_101.TextWrapped = true
+obj_101.Name = "Teleport to lobby"
+obj_101.Parent = obj_94
+local obj_102 = Instance.new("UICorner")
+obj_102.CornerRadius = UDim.new(0, 5)
+obj_102.Parent = obj_101
+local obj_103 = Instance.new("UIStroke")
+obj_103.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_103.Color = Color3.fromRGB(255, 255, 255)
+obj_103.Thickness = 4
+obj_103.Parent = obj_101
+local obj_104 = Instance.new("UIGradient")
+obj_104.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_104.Rotation = -50
+obj_104.Parent = obj_103
+local obj_105 = Instance.new("LocalScript")
 obj_105.Parent = obj_104
 local obj_106 = Instance.new("LocalScript")
-obj_106.Parent = obj_105
-local obj_107 = Instance.new("LocalScript")
-obj_107.Name = "TeleportManager"
-obj_107.Parent = obj_95
-local obj_108 = Instance.new("TextButton")
-obj_108.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_108.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_108.BorderSizePixel = 0
-obj_108.Position = UDim2.new(0, 0, 0.5, 0)
-obj_108.Size = UDim2.new(0, 319, 0, 30)
-obj_108.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_108.Text = "Teleport to safe arena"
-obj_108.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_108.TextScaled = true
-obj_108.TextSize = 14
-obj_108.TextWrapped = true
-obj_108.Name = "Teleport to safe arena"
-obj_108.Parent = obj_95
-local obj_109 = Instance.new("UICorner")
-obj_109.CornerRadius = UDim.new(0, 5)
-obj_109.Parent = obj_108
-local obj_110 = Instance.new("UIStroke")
-obj_110.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_110.Color = Color3.fromRGB(255, 255, 255)
-obj_110.Thickness = 4
-obj_110.Parent = obj_108
-local obj_111 = Instance.new("UIGradient")
-obj_111.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_111.Rotation = -50
+obj_106.Name = "TeleportManager"
+obj_106.Parent = obj_94
+local obj_107 = Instance.new("TextButton")
+obj_107.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_107.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_107.BorderSizePixel = 0
+obj_107.Position = UDim2.new(0, 0, 0.5, 0)
+obj_107.Size = UDim2.new(0, 319, 0, 30)
+obj_107.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_107.Text = "Teleport to safe arena"
+obj_107.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_107.TextScaled = true
+obj_107.TextSize = 14
+obj_107.TextWrapped = true
+obj_107.Name = "Teleport to safe arena"
+obj_107.Parent = obj_94
+local obj_108 = Instance.new("UICorner")
+obj_108.CornerRadius = UDim.new(0, 5)
+obj_108.Parent = obj_107
+local obj_109 = Instance.new("UIStroke")
+obj_109.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_109.Color = Color3.fromRGB(255, 255, 255)
+obj_109.Thickness = 4
+obj_109.Parent = obj_107
+local obj_110 = Instance.new("UIGradient")
+obj_110.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_110.Rotation = -50
+obj_110.Parent = obj_109
+local obj_111 = Instance.new("LocalScript")
 obj_111.Parent = obj_110
-local obj_112 = Instance.new("LocalScript")
-obj_112.Parent = obj_111
-local obj_113 = Instance.new("TextLabel")
+local obj_112 = Instance.new("TextLabel")
+obj_112.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+obj_112.BackgroundTransparency = 1
+obj_112.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_112.BorderSizePixel = 0
+obj_112.Position = UDim2.new(0.010803712531924248, 0, -0.002648700727149844, 0)
+obj_112.Size = UDim2.new(0, 361, 0, 24)
+obj_112.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_112.Text = "Teleport"
+obj_112.TextColor3 = Color3.fromRGB(95, 0, 0)
+obj_112.TextScaled = true
+obj_112.TextSize = 17
+obj_112.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
+obj_112.TextWrapped = true
+obj_112.Parent = obj_93
+local obj_113 = Instance.new("Frame")
 obj_113.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 obj_113.BackgroundTransparency = 1
 obj_113.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_113.BorderSizePixel = 0
-obj_113.Position = UDim2.new(0.010803712531924248, 0, -0.002648700727149844, 0)
-obj_113.Size = UDim2.new(0, 361, 0, 24)
-obj_113.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_113.Text = "Teleport"
-obj_113.TextColor3 = Color3.fromRGB(95, 0, 0)
-obj_113.TextScaled = true
-obj_113.TextSize = 17
-obj_113.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
-obj_113.TextWrapped = true
-obj_113.Parent = obj_94
+obj_113.Position = UDim2.new(0.18438178300857544, 0, 0.1335877925157547, 0)
+obj_113.Size = UDim2.new(0, 370, 0, 227)
+obj_113.Name = "Config"
+obj_113.Parent = obj_26
 local obj_114 = Instance.new("Frame")
 obj_114.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 obj_114.BackgroundTransparency = 1
 obj_114.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_114.BorderSizePixel = 0
-obj_114.Position = UDim2.new(0.18438178300857544, 0, 0.1335877925157547, 0)
-obj_114.Size = UDim2.new(0, 370, 0, 227)
-obj_114.Visible = false
-obj_114.Name = "Config"
-obj_114.Parent = obj_26
-local obj_115 = Instance.new("Frame")
-obj_115.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-obj_115.BackgroundTransparency = 1
+obj_114.Position = UDim2.new(0.09459459781646729, 0, 0.013215859420597553, 0)
+obj_114.Size = UDim2.new(0, 300, 0, 224)
+obj_114.Parent = obj_113
+local obj_115 = Instance.new("TextButton")
+obj_115.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 obj_115.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_115.BorderSizePixel = 0
-obj_115.Position = UDim2.new(0.09459459781646729, 0, 0.013215859420597553, 0)
-obj_115.Size = UDim2.new(0, 300, 0, 224)
+obj_115.Position = UDim2.new(0, 0, 0.18888889253139496, 0)
+obj_115.Size = UDim2.new(0, 299, 0, 30)
+obj_115.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_115.Text = "Auto Execute"
+obj_115.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_115.TextScaled = true
+obj_115.TextSize = 14
+obj_115.TextWrapped = true
+obj_115.Name = "Auto Execute"
 obj_115.Parent = obj_114
-local obj_116 = Instance.new("TextButton")
-obj_116.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_116.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_116.BorderSizePixel = 0
-obj_116.Position = UDim2.new(0, 0, 0.18888889253139496, 0)
-obj_116.Size = UDim2.new(0, 299, 0, 30)
-obj_116.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_116.Text = "Auto Execute"
-obj_116.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_116.TextScaled = true
-obj_116.TextSize = 14
-obj_116.TextWrapped = true
-obj_116.Name = "telekinesis"
+local obj_116 = Instance.new("UICorner")
+obj_116.CornerRadius = UDim.new(0, 5)
 obj_116.Parent = obj_115
-local obj_117 = Instance.new("UICorner")
-obj_117.CornerRadius = UDim.new(0, 5)
-obj_117.Parent = obj_116
-local obj_118 = Instance.new("UIStroke")
-obj_118.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_118.Color = Color3.fromRGB(255, 255, 255)
-obj_118.Thickness = 4
-obj_118.Parent = obj_116
-local obj_119 = Instance.new("UIGradient")
-obj_119.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_119.Rotation = -50
+local obj_117 = Instance.new("UIStroke")
+obj_117.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_117.Color = Color3.fromRGB(255, 255, 255)
+obj_117.Thickness = 4
+obj_117.Parent = obj_115
+local obj_118 = Instance.new("UIGradient")
+obj_118.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_118.Rotation = -50
+obj_118.Parent = obj_117
+local obj_119 = Instance.new("LocalScript")
 obj_119.Parent = obj_118
 local obj_120 = Instance.new("LocalScript")
-obj_120.Parent = obj_119
+obj_120.Parent = obj_115
 local obj_121 = Instance.new("TextButton")
 obj_121.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 obj_121.BorderColor3 = Color3.fromRGB(0, 0, 0)
@@ -766,8 +765,8 @@ obj_121.TextColor3 = Color3.fromRGB(90, 0, 0)
 obj_121.TextScaled = true
 obj_121.TextSize = 14
 obj_121.TextWrapped = true
-obj_121.Name = "telekinesis"
-obj_121.Parent = obj_115
+obj_121.Name = "DestroyGUI"
+obj_121.Parent = obj_114
 local obj_122 = Instance.new("UICorner")
 obj_122.CornerRadius = UDim.new(0, 5)
 obj_122.Parent = obj_121
@@ -782,91 +781,93 @@ obj_124.Rotation = -50
 obj_124.Parent = obj_123
 local obj_125 = Instance.new("LocalScript")
 obj_125.Parent = obj_124
-local obj_126 = Instance.new("TextLabel")
-obj_126.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-obj_126.BackgroundTransparency = 1
-obj_126.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_126.BorderSizePixel = 0
-obj_126.Position = UDim2.new(0.00013741158181801438, 0, 0.032593581825494766, 0)
-obj_126.Size = UDim2.new(0, 361, 0, 24)
-obj_126.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_126.Text = "Config"
-obj_126.TextColor3 = Color3.fromRGB(95, 0, 0)
-obj_126.TextScaled = true
-obj_126.TextSize = 17
-obj_126.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
-obj_126.TextWrapped = true
-obj_126.Parent = obj_114
-local obj_127 = Instance.new("TextButton")
-obj_127.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+local obj_126 = Instance.new("LocalScript")
+obj_126.Parent = obj_121
+local obj_127 = Instance.new("TextLabel")
+obj_127.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+obj_127.BackgroundTransparency = 1
 obj_127.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_127.BorderSizePixel = 0
-obj_127.Position = UDim2.new(-0.0004569605807773769, 0, 0.5813512206077576, 0)
-obj_127.Size = UDim2.new(0, 82, 0, 28)
+obj_127.Position = UDim2.new(0.00013741158181801438, 0, 0.032593581825494766, 0)
+obj_127.Size = UDim2.new(0, 361, 0, 24)
 obj_127.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
 obj_127.Text = "Config"
-obj_127.TextColor3 = Color3.fromRGB(81, 0, 0)
-obj_127.TextSize = 21
+obj_127.TextColor3 = Color3.fromRGB(95, 0, 0)
+obj_127.TextScaled = true
+obj_127.TextSize = 17
+obj_127.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
 obj_127.TextWrapped = true
-obj_127.Name = "5"
-obj_127.Parent = obj_2
-local obj_128 = Instance.new("UIStroke")
-obj_128.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_128.Color = Color3.fromRGB(99, 9, 2)
-obj_128.Thickness = 2
-obj_128.Parent = obj_127
-local obj_129 = Instance.new("LocalScript")
-obj_129.Name = "PagesManager"
-obj_129.Parent = obj_2
+obj_127.Parent = obj_113
+local obj_128 = Instance.new("TextButton")
+obj_128.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_128.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_128.BorderSizePixel = 0
+obj_128.Position = UDim2.new(-0.0004569605807773769, 0, 0.5813512206077576, 0)
+obj_128.Size = UDim2.new(0, 82, 0, 28)
+obj_128.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_128.Text = "Config"
+obj_128.TextColor3 = Color3.fromRGB(81, 0, 0)
+obj_128.TextSize = 21
+obj_128.TextWrapped = true
+obj_128.Name = "5"
+obj_128.Parent = obj_2
+local obj_129 = Instance.new("UIStroke")
+obj_129.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_129.Color = Color3.fromRGB(99, 9, 2)
+obj_129.Thickness = 2
+obj_129.Parent = obj_128
 local obj_130 = Instance.new("LocalScript")
-obj_130.Name = "AnimationButton"
-obj_130.Parent = obj_1
-local obj_131 = Instance.new("TextButton")
-obj_131.AnchorPoint = Vector2.new(0, 0.5)
-obj_131.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_131.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_131.BorderSizePixel = 0
-obj_131.Position = UDim2.new(0.004434589762240648, 40, 0.5, 0)
-obj_131.Size = UDim2.new(0, 51, 0, 51)
-obj_131.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
-obj_131.Text = ""
-obj_131.TextColor3 = Color3.fromRGB(0, 0, 0)
-obj_131.TextSize = 14
-obj_131.Name = "floating Button"
+obj_130.Name = "PagesManager"
+obj_130.Parent = obj_2
+local obj_131 = Instance.new("LocalScript")
+obj_131.Name = "AnimationButton"
 obj_131.Parent = obj_1
-local obj_132 = Instance.new("UIStroke")
-obj_132.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_132.Color = Color3.fromRGB(255, 255, 255)
-obj_132.Thickness = 3
-obj_132.Parent = obj_131
-local obj_133 = Instance.new("UIGradient")
-obj_133.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_133.Rotation = -50
+local obj_132 = Instance.new("TextButton")
+obj_132.AnchorPoint = Vector2.new(0, 0.5)
+obj_132.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_132.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_132.BorderSizePixel = 0
+obj_132.Position = UDim2.new(0.004434589762240648, 40, 0.5, 0)
+obj_132.Size = UDim2.new(0, 51, 0, 51)
+obj_132.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+obj_132.Text = ""
+obj_132.TextColor3 = Color3.fromRGB(0, 0, 0)
+obj_132.TextSize = 14
+obj_132.Name = "floating Button"
+obj_132.Parent = obj_1
+local obj_133 = Instance.new("UIStroke")
+obj_133.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_133.Color = Color3.fromRGB(255, 255, 255)
+obj_133.Thickness = 3
 obj_133.Parent = obj_132
-local obj_134 = Instance.new("LocalScript")
+local obj_134 = Instance.new("UIGradient")
+obj_134.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_134.Rotation = -50
 obj_134.Parent = obj_133
 local obj_135 = Instance.new("LocalScript")
-obj_135.Name = "Drag"
-obj_135.Parent = obj_131
-local obj_136 = Instance.new("ImageLabel")
-obj_136.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-obj_136.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_136.BorderSizePixel = 0
-obj_136.Position = UDim2.new(0.06604961305856705, 0, 0.05882352963089943, 0)
-obj_136.Size = UDim2.new(0, 44, 0, 44)
-obj_136.Image = "rbxassetid://80933759596338"
-obj_136.Parent = obj_131
-local obj_137 = Instance.new("LocalScript")
-obj_137.Parent = obj_131
-local obj_138 = Instance.new("UICorner")
-obj_138.CornerRadius = UDim.new(0, 9)
-obj_138.Parent = obj_131
-local obj_139 = Instance.new("LocalScript")
-obj_139.Name = "EntradaHUD"
-obj_139.Parent = obj_1
+obj_135.Parent = obj_134
+local obj_136 = Instance.new("LocalScript")
+obj_136.Name = "Drag"
+obj_136.Parent = obj_132
+local obj_137 = Instance.new("ImageLabel")
+obj_137.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+obj_137.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_137.BorderSizePixel = 0
+obj_137.Position = UDim2.new(0.06604961305856705, 0, 0.05882352963089943, 0)
+obj_137.Size = UDim2.new(0, 44, 0, 44)
+obj_137.Image = "rbxassetid://80933759596338"
+obj_137.Parent = obj_132
+local obj_138 = Instance.new("LocalScript")
+obj_138.Parent = obj_132
+local obj_139 = Instance.new("UICorner")
+obj_139.CornerRadius = UDim.new(0, 9)
+obj_139.Parent = obj_132
 local obj_140 = Instance.new("LocalScript")
-obj_140.Name = "TopBar"
+obj_140.Name = "EntradaHUD"
 obj_140.Parent = obj_1
+local obj_141 = Instance.new("LocalScript")
+obj_141.Name = "TopBar"
+obj_141.Parent = obj_1
 obj_1.Parent = game:GetService("CoreGui")
 task.spawn(function()
 	local script = obj_4
@@ -1826,17 +1827,312 @@ end)
 end)
 task.spawn(function()
 	local script = obj_86
-local button = script.Parent
-if not button or not button:IsA("GuiButton") then return end
-
-button.MouseButton1Click:Connect(function()
-	local screenGui = button:FindFirstAncestorOfClass("ScreenGui")
-	if screenGui then
-		pcall(function()
-			screenGui:Destroy()
-		end)
+--[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+local re=game:GetService("Workspace")
+local sandbox=function(var,func)
+	local env=getfenv(func)
+	local newenv=setmetatable({},{
+		__index=function(self,k)
+			if k=="script" then
+				return var
+			else
+				return env[k]
+			end
+		end,
+	})
+	setfenv(func,newenv)
+	return func
+end
+cors={}
+local _Name="Telekinesis V5"
+local uis=game:GetService("UserInputService")
+local _Ins, _CF_new, _VTR_new=Instance.new, CFrame.new, Vector3.new
+mas=_Ins("Model",game:GetService("Lighting"))
+local con=getfenv().sethiddenproperty
+Tool0=_Ins("Tool")
+Part1=_Ins("Part")
+Script2=_Ins("Script")
+local selectionbox=Instance.new("SelectionBox", game:GetService("Players").LocalPlayer.Character)
+selectionbox.LineThickness=0.3
+selectionbox.Color3=Color3.fromRGB(255, 255, 255)	
+LocalScript3=_Ins("LocalScript")
+re=game:GetService("RunService")
+Tool0.Name=_Name
+Tool0.Parent=mas
+Tool0.Grip=_CF_new(0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+Tool0.GripPos=_VTR_new(0, 0, 1)
+Part1.Name="Handle"
+Part1.Parent=Tool0
+local changed="Changed"
+Part1.CFrame=_CF_new(-3.5, 5.30000019, -3.5, 1, 0, 0, 0, -1, 0, 0, 0, -1)
+Part1.Orientation=_VTR_new(0, 180, 180)
+Part1.Position=_VTR_new(-3.5, 5.300000190734863, -3.5)
+Part1.Rotation=_VTR_new(-180, 0, 0)
+Part1.Color=Color3.new(0.972549, 0.972549, 0.972549)
+Part1.Transparency=1
+local cam=re.RenderStepped
+local w=wait
+Part1.Size=_VTR_new(1, 1, 1)
+Part1.BottomSurface=Enum.SurfaceType.Smooth
+Part1.BrickColor=BrickColor.new("Institutional white")
+Part1.Locked=true
+local speed=31
+local mb=uis.TouchEnabled
+Part1.TopSurface=Enum.SurfaceType.Smooth
+Part1.brickColor=BrickColor.new("Institutional white")
+Script2.Name="LineConnect"
+Script2.Parent=Tool0
+local Sound=_Ins("Sound", game.Workspace)
+Sound.SoundId="rbxassetid://1092093337"
+Sound:Play()
+cam:Connect(function() if con then con(game:GetService("Players").LocalPlayer, changed, speed) end end)
+table.insert(cors,sandbox(Script2,function()
+	w()
+	local check=script.Part2
+	local part1=script.Part1.Value
+	local part2=script.Part2.Value
+	local parent=script.Par.Value
+	local color=script.Color
+	local line=_Ins("Part")
+	line.TopSurface=0
+	line.BottomSurface=0
+	line.Reflectance=.5
+	line.Name="Laser"
+	line.Locked=true
+	line.CanCollide=false
+	line.Anchored=true
+	line.formFactor=0
+	line.Size=_VTR_new(1,1,1)
+	local mesh=_Ins("BlockMesh")
+	mesh.Parent=line
+	while true do
+		if (check.Value==nil) then break end
+		if (part1==nil or part2==nil or parent==nil) then break end
+		if (part1.Parent==nil or part2.Parent==nil) then break end
+		if (parent.Parent==nil) then break end
+		local lv=_CF_new(part1.Position,part2.Position)
+		local dist=(part1.Position-part2.Position).magnitude
+		line.Parent=parent
+		line.BrickColor=color.Value.BrickColor
+		line.Reflectance=color.Value.Reflectance
+		line.Transparency=color.Value.Transparency
+		line.CFrame=_CF_new(part1.Position+lv.lookVector*dist/2)
+		line.CFrame=_CF_new(line.Position,part2.Position)
+		mesh.Scale=_VTR_new(.25,.25,dist)
+		w()
 	end
-end)
+	line:remove()
+	script:remove() 
+end))
+changed="SimulationRadius"
+Script2.Disabled=true
+LocalScript3.Name="MainScript"
+LocalScript3.Parent=Tool0
+table.insert(cors,sandbox(LocalScript3,function()
+	w() 
+	tool=script.Parent
+	lineconnect=tool.LineConnect
+	object=nil
+	mousedown=false
+	found=false
+	BP=_Ins("BodyPosition")
+	BP.maxForce=_VTR_new(math.huge*math.huge,math.huge*math.huge,math.huge*math.huge) --pwns everyone elses bodyposition
+	BP.P=BP.P*3
+	dist=nil
+	point=_Ins("Part")
+	point.Locked=true
+	point.Anchored=true
+	point.formFactor=0
+	point.Shape=0
+	point.BrickColor=BrickColor.Blue() 
+	point.Size=_VTR_new(1,1,1)
+	point.CanCollide=false
+	local mesh=_Ins("SpecialMesh")
+	mesh.MeshType="Sphere"
+	mesh.Scale=_VTR_new(.7,.7,.7)
+	mesh.Parent=point
+	handle=tool.Handle
+	front=tool.Handle
+	color=tool.Handle
+	objval=nil
+	local hooked=false 
+	local hookBP=BP:clone() 
+	hookBP.maxForce=_VTR_new(30000,30000,30000) 
+
+	local LineConnect=function(part1,part2,parent)
+		local p1=_Ins("ObjectValue")
+		p1.Value=part1
+		p1.Name="Part1"
+		local p2=_Ins("ObjectValue")
+		p2.Value=part2
+		p2.Name="Part2"
+		local par=_Ins("ObjectValue")
+		par.Value=parent
+		par.Name="Par"
+		local col=_Ins("ObjectValue")
+		col.Value=color
+		col.Name="Color"
+		local s=lineconnect:clone()
+		s.Disabled=false
+		p1.Parent=s
+		p2.Parent=s
+		par.Parent=s
+		col.Parent=s
+		s.Parent=workspace
+		if (part2==object) then
+			objval=p2
+		end
+	end
+
+	local onButton1Down=function(mouse)
+		if (mousedown==true) then return end
+		mousedown=true
+		coroutine.resume(coroutine.create(function()
+			local p=point:clone()
+			p.Parent=tool
+			LineConnect(front,p,workspace)
+			while (mousedown==true) do
+				p.Parent=tool
+				if (object==nil) then
+					if (mouse.Target==nil) then
+						local lv=_CF_new(front.Position,mouse.Hit.p)
+						p.CFrame=_CF_new(front.Position+(lv.lookVector*1000))
+					else
+						p.CFrame=_CF_new(mouse.Hit.p)
+					end
+				else
+					LineConnect(front,object,workspace)
+					break
+				end
+				w()
+			end
+			p:remove()
+		end))
+		while (mousedown==true) do
+			if (mouse.Target~=nil) then
+				local t=mouse.Target
+				if (t.Anchored==false) then
+					object=t
+					selectionbox.Adornee=object
+					dist=(object.Position-front.Position).magnitude
+					break
+				end
+			end
+			w()
+		end
+		while (mousedown==true) do
+			if (object.Parent==nil) then break end
+			local lv=_CF_new(front.Position,mouse.Hit.p)
+			BP.Parent=object
+			BP.position=front.Position+lv.lookVector*dist
+			w()
+		end
+		BP:remove()
+		object=nil
+		objval.Value=nil
+		selectionbox.Adornee=nil
+	end
+
+	local onKeyDown=function(key,mouse) 
+		local key=key:lower() 
+		local yesh=false 
+		if (key=="q") then 
+			if (dist>=5) then 
+				dist=dist-5 
+			end 
+		end
+		if (key=="u") then 
+			if (dist ~=1) then 
+				BX=_Ins("BodyGyro")
+				BX.MaxTorque=_VTR_new(math.huge,0,math.huge)
+				BX.CFrame=BX.CFrame * CFrame.Angles(0, math.rad(45), 0)
+				BX.D=0
+				BX.Parent=object
+				--object.CFrame=CFrame.Angles(math.rad(90), 0,0) -- not used
+				--object.Orientation=_VTR_new(50,0,0)
+				--BX.Orientation=_VTR_new(23,0,0)
+			end 
+		end 
+		if (key=="p") then 
+			if (dist ~=1) then
+				BX=_Ins("BodyVelocity")
+				BX.maxForce=_VTR_new(0,math.huge,0)
+				BX.velocity=_VTR_new(0,1,0)
+				--BX.CFrame=BX.CFrame * CFrame.Angles(0, math.rad(45), 0)
+				BX.Parent=object
+			end 
+		end 
+		if key == "l" then 
+			if (object==nil) then return end 
+			for _,v in pairs(object:children()) do 
+				if v.className == "BodyGyro" then 
+					return nil 
+				end 
+			end 
+			BG=_Ins("BodyGyro") 
+			BG.maxTorque=_VTR_new(math.huge,math.huge,math.huge) 
+			BG.cframe=_CF_new(object.CFrame.p) 
+			BG.Parent=object 
+			repeat w() until(object.CFrame == _CF_new(object.CFrame.p))
+			BG.Parent=nil 
+			if (object==nil) then return end 
+			for _,v in pairs(object:children()) do 
+				if v.className == "BodyGyro" then 
+					v.Parent=nil 
+				end 
+			end 
+			object.Velocity=_VTR_new(0,0,0) 
+			object.RotVelocity=_VTR_new(0,0,0) 
+		end 
+		if (key=="y") then 
+			if (dist ~=100) then 
+				dist=100 
+			end 
+		end 
+		if (key=="j") then 
+			if (dist~=5000) then 
+				dist=5000 
+			end 
+		end
+		if (key=="e") then
+			dist=dist+5
+		end
+		if (key=="x") then 
+			if dist ~= 15 then 
+				dist=15 
+			end 
+		end 
+	end
+	local onEquipped=function(mouse)
+		keymouse=mouse
+		local char=tool.Parent
+		human=char.Humanoid
+		human.Changed:connect(function() if (human.Health==0) then mousedown=false BP:remove() point:remove() tool:remove() end end)
+		mouse.Button1Down:connect(function() onButton1Down(mouse) end)
+		mouse.KeyDown:connect(function(key) onKeyDown(key,mouse) end)
+		mouse.Icon="rbxasset://textures\\GunCursor.png"
+		if mb then
+			uis.TouchLongPress:Connect(function() onKeyDown("y",mouse) end)
+			uis.TouchEnded:Connect(function() mousedown=false end)
+		else
+			mouse.Button1Up:connect(function() mousedown=false end)
+		end
+	end
+	tool.Equipped:connect(onEquipped)
+	tool.Unequipped:connect(function() mousedown=false end)
+end))
+for i,v in pairs(mas:GetChildren()) do
+	v.Parent=game:GetService("Players").LocalPlayer.Backpack
+	pcall(function() v:MakeJoints() end)
+end
+mas:Destroy()
+for i,v in pairs(cors) do
+	spawn(function()
+		pcall(v)
+	end)
+end
 end)
 task.spawn(function()
 	local script = obj_91
@@ -1860,344 +2156,42 @@ end)
 end)
 task.spawn(function()
 	local script = obj_92
-local button = script.Parent
-if not button or not button:IsA("GuiButton") then return end
-
-local autoExecEnabled = false
-local autoExecFile = "autoexec/BloxLuauAutoExec.lua"
-
--- Coloque aqui o código ou loadstring que deve rodar automaticamente ao entrar no jogo
-local autoExecPayload = [[loadstring(game:HttpGet("https://raw.githubusercontent.com/ArthurAguiar325/BLOXLUAU-HUB/refs/heads/main/BLOXLUAU%20HUB"))()]]
-repeat task.wait() until game:IsLoaded()
-task.wait(1)
--- cole aqui o script ou loadstring do seu hub
-
-local function getQueueFunction()
-	if type(queue_on_teleport) == "function" then
-		return queue_on_teleport
-	end
-	if type(queueonteleport) == "function" then
-		return queueonteleport
-	end
-	if syn and type(syn.queue_on_teleport) == "function" then
-		return syn.queue_on_teleport
-	end
-	return nil
-end
-
-local function writeAutoExecFile()
-	if type(writefile) ~= "function" then return false end
-	if type(isfolder) == "function" and type(makefolder) == "function" then
-		local okFolder, exists = pcall(isfolder, "autoexec")
-		if okFolder and not exists then
-			pcall(makefolder, "autoexec")
-		end
-	end
-	local okWrite = pcall(writefile, autoExecFile, autoExecPayload)
-	return okWrite == true
-end
-
-local function removeAutoExecFile()
-	if type(delfile) == "function" and type(isfile) == "function" then
-		local okFile, exists = pcall(isfile, autoExecFile)
-		if okFile and exists then
-			pcall(delfile, autoExecFile)
-		end
-	end
-end
-
-local function queueForNextLoad()
-	local qFunc = getQueueFunction()
-	if qFunc then
-		pcall(qFunc, autoExecPayload)
-	end
-end
-
-local function updateButtonState()
-	if button:IsA("TextButton") then
-		button.Text = autoExecEnabled and "Auto Execute: ON" or "Auto Execute: OFF"
-	end
-end
-
-updateButtonState()
-
-button.MouseButton1Click:Connect(function()
-	autoExecEnabled = not autoExecEnabled
-	updateButtonState()
-
-	if autoExecEnabled then
-		writeAutoExecFile()
-		queueForNextLoad()
-	else
-		removeAutoExecFile()
-	end
+--[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+mouse = game.Players.LocalPlayer:GetMouse()
+tool = Instance.new("Tool")
+tool.RequiresHandle = false
+tool.Name = "Tp tool(Equip to Click TP)"
+tool.Activated:connect(function()
+	local pos = mouse.Hit+Vector3.new(0,2.5,0)
+	pos = CFrame.new(pos.X,pos.Y,pos.Z)
+	game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = pos
 end)
+tool.Parent = game.Players.LocalPlayer.Backpack
 end)
 task.spawn(function()
-	local script = obj_93
-local Players = game:GetService("Players")
-local UserInputService = game:GetService("UserInputService")
+	local script = obj_99
+---UI Gradient for BloxLuau 1.0.1
+--put it in UIGradient.
+
 local RunService = game:GetService("RunService")
 
-local localPlayer = Players.LocalPlayer
-local camera = workspace.CurrentCamera
-local container = script.Parent
+local gradient = script.Parent
+if not gradient or not gradient:IsA("UIGradient") then return end
 
-if not container then return end
+local speed = 90 -- graus por segundo (aumente para girar mais rápido)
+local currentRotation = gradient.Rotation
 
-local tpButton = container:FindFirstChild("TP Tool", true)
-local telekinesisButton = container:FindFirstChild("telekinesis", true)
-
-local tpTouchConn = nil
-
-local function removeExistingTool(toolName)
-	local backpack = localPlayer:FindFirstChild("Backpack")
-	if backpack then
-		local t = backpack:FindFirstChild(toolName)
-		if t then t:Destroy() end
+RunService.RenderStepped:Connect(function(dt)
+	if gradient and gradient.Parent then
+		currentRotation = (currentRotation + speed * dt) % 360
+		gradient.Rotation = currentRotation
 	end
-	local char = localPlayer.Character
-	if char then
-		local t = char:FindFirstChild(toolName)
-		if t then t:Destroy() end
-	end
-end
-
-local function giveTpTool()
-	local char = localPlayer.Character or localPlayer.CharacterAdded:Wait()
-	local hum = char:WaitForChild("Humanoid")
-	local root = char:WaitForChild("HumanoidRootPart")
-
-	removeExistingTool("Teleport Tool")
-
-	if tpTouchConn then
-		tpTouchConn:Disconnect()
-		tpTouchConn = nil
-	end
-
-	local tool = Instance.new("Tool")
-	tool.Name = "Teleport Tool"
-	tool.RequiresHandle = false
-	tool.Parent = localPlayer:WaitForChild("Backpack")
-
-	local function tp(pos)
-		local curChar = localPlayer.Character
-		local curRoot = curChar and curChar:FindFirstChild("HumanoidRootPart")
-		local cam = workspace.CurrentCamera
-		if not curChar or not curRoot or not cam then return end
-
-		local ray = cam:ViewportPointToRay(pos.X, pos.Y)
-		local rp = RaycastParams.new()
-		rp.FilterDescendantsInstances = {curChar, cam}
-		rp.FilterType = Enum.RaycastFilterType.Exclude
-
-		local hit = workspace:Raycast(ray.Origin, ray.Direction * 5000, rp)
-		local p = hit and hit.Position or (ray.Origin + ray.Direction * 5000)
-		local _, y = curRoot.CFrame:ToOrientation()
-		curRoot.CFrame = CFrame.new(p) * CFrame.Angles(0, y, 0)
-	end
-
-	tool.Activated:Connect(function()
-		if UserInputService.TouchEnabled then return end
-		tp(UserInputService:GetMouseLocation())
-	end)
-
-	tpTouchConn = UserInputService.TouchTap:Connect(function(t, g)
-		local curChar = localPlayer.Character
-		if g or not curChar or tool.Parent ~= curChar or #t == 0 then return end
-		tp(Vector2.new(t[1].X, t[1].Y))
-	end)
-
-	tool.Destroying:Connect(function()
-		if tpTouchConn then
-			tpTouchConn:Disconnect()
-			tpTouchConn = nil
-		end
-	end)
-
-	task.spawn(function()
-		if hum and hum.Parent then
-			hum:EquipTool(tool)
-		end
-	end)
-end
-
-local function giveTelekinesisTool()
-	local char = localPlayer.Character or localPlayer.CharacterAdded:Wait()
-	local hum = char:WaitForChild("Humanoid")
-
-	removeExistingTool("Telekinesis")
-
-	local tool = Instance.new("Tool")
-	tool.Name = "Telekinesis"
-	tool.RequiresHandle = false
-	tool.Parent = localPlayer:WaitForChild("Backpack")
-
-	local grabbedPart = nil
-	local grabDistance = 20
-	local pointerPos = nil
-	local activeTouch = nil
-
-	local bodyPos = nil
-	local bodyGyro = nil
-	local highlight = nil
-
-	local inputBeganConn = nil
-	local inputChangedConn = nil
-	local inputEndedConn = nil
-	local renderConn = nil
-
-	local function releasePart()
-		if bodyPos then
-			bodyPos:Destroy()
-			bodyPos = nil
-		end
-		if bodyGyro then
-			bodyGyro:Destroy()
-			bodyGyro = nil
-		end
-		if highlight then
-			highlight:Destroy()
-			highlight = nil
-		end
-		grabbedPart = nil
-		activeTouch = nil
-	end
-
-	local function tryGrab(screenPos)
-		local curChar = localPlayer.Character
-		local cam = workspace.CurrentCamera
-		if not curChar or not cam then return end
-
-		local ray = cam:ViewportPointToRay(screenPos.X, screenPos.Y)
-		local rp = RaycastParams.new()
-		rp.FilterDescendantsInstances = {curChar, cam}
-		rp.FilterType = Enum.RaycastFilterType.Exclude
-
-		local hit = workspace:Raycast(ray.Origin, ray.Direction * 120, rp)
-		if hit and hit.Instance and hit.Instance:IsA("BasePart") and not hit.Instance.Anchored then
-			local target = hit.Instance
-			if target:IsDescendantOf(curChar) then return end
-
-			releasePart()
-			grabbedPart = target
-			grabDistance = math.clamp((hit.Position - cam.CFrame.Position).Magnitude, 8, 80)
-			pointerPos = screenPos
-
-			bodyPos = Instance.new("BodyPosition")
-			bodyPos.MaxForce = Vector3.new(1e6, 1e6, 1e6)
-			bodyPos.P = 25000
-			bodyPos.D = 1200
-			bodyPos.Position = target.Position
-			bodyPos.Parent = target
-
-			bodyGyro = Instance.new("BodyGyro")
-			bodyGyro.MaxTorque = Vector3.new(1e6, 1e6, 1e6)
-			bodyGyro.P = 15000
-			bodyGyro.D = 800
-			bodyGyro.CFrame = target.CFrame
-			bodyGyro.Parent = target
-
-			highlight = Instance.new("SelectionBox")
-			highlight.Adornee = target
-			highlight.LineThickness = 0.04
-			highlight.Color3 = Color3.fromRGB(0, 170, 255)
-			highlight.Parent = target
-		end
-	end
-
-	local function isEquipped()
-		local curChar = localPlayer.Character
-		return curChar ~= nil and tool.Parent == curChar
-	end
-
-	inputBeganConn = UserInputService.InputBegan:Connect(function(input, gameProcessed)
-		if gameProcessed or not isEquipped() then return end
-
-		if input.UserInputType == Enum.UserInputType.MouseButton1 then
-			pointerPos = UserInputService:GetMouseLocation()
-			tryGrab(pointerPos)
-		elseif input.UserInputType == Enum.UserInputType.Touch then
-			if not activeTouch then
-				activeTouch = input
-				pointerPos = Vector2.new(input.Position.X, input.Position.Y)
-				tryGrab(pointerPos)
-			end
-		end
-	end)
-
-	inputChangedConn = UserInputService.InputChanged:Connect(function(input)
-		if not grabbedPart then return end
-
-		if input.UserInputType == Enum.UserInputType.MouseMovement then
-			pointerPos = UserInputService:GetMouseLocation()
-		elseif input.UserInputType == Enum.UserInputType.Touch and input == activeTouch then
-			pointerPos = Vector2.new(input.Position.X, input.Position.Y)
-		elseif input.UserInputType == Enum.UserInputType.MouseWheel then
-			grabDistance = math.clamp(grabDistance + input.Position.Z * 4, 6, 100)
-		end
-	end)
-
-	inputEndedConn = UserInputService.InputEnded:Connect(function(input)
-		if input.UserInputType == Enum.UserInputType.MouseButton1 then
-			releasePart()
-		elseif input.UserInputType == Enum.UserInputType.Touch and input == activeTouch then
-			releasePart()
-		end
-	end)
-
-	renderConn = RunService.RenderStepped:Connect(function()
-		if not isEquipped() then
-			if grabbedPart then
-				releasePart()
-			end
-			return
-		end
-
-		if grabbedPart and bodyPos and pointerPos then
-			if not grabbedPart.Parent or grabbedPart.Anchored then
-				releasePart()
-				return
-			end
-
-			local cam = workspace.CurrentCamera
-			if cam then
-				local ray = cam:ViewportPointToRay(pointerPos.X, pointerPos.Y)
-				bodyPos.Position = ray.Origin + ray.Direction * grabDistance
-				if bodyGyro then
-					bodyGyro.CFrame = cam.CFrame
-				end
-			end
-		end
-	end)
-
-	tool.Unequipped:Connect(releasePart)
-
-	tool.Destroying:Connect(function()
-		releasePart()
-		if inputBeganConn then inputBeganConn:Disconnect() end
-		if inputChangedConn then inputChangedConn:Disconnect() end
-		if inputEndedConn then inputEndedConn:Disconnect() end
-		if renderConn then renderConn:Disconnect() end
-	end)
-
-	task.spawn(function()
-		if hum and hum.Parent then
-			hum:EquipTool(tool)
-		end
-	end)
-end
-
-if tpButton and tpButton:IsA("GuiButton") then
-	tpButton.MouseButton1Click:Connect(giveTpTool)
-end
-
-if telekinesisButton and telekinesisButton:IsA("GuiButton") then
-	telekinesisButton.MouseButton1Click:Connect(giveTelekinesisTool)
-end
+end)
 end)
 task.spawn(function()
-	local script = obj_100
+	local script = obj_105
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -2218,26 +2212,6 @@ end)
 end)
 task.spawn(function()
 	local script = obj_106
----UI Gradient for BloxLuau 1.0.1
---put it in UIGradient.
-
-local RunService = game:GetService("RunService")
-
-local gradient = script.Parent
-if not gradient or not gradient:IsA("UIGradient") then return end
-
-local speed = 90 -- graus por segundo (aumente para girar mais rápido)
-local currentRotation = gradient.Rotation
-
-RunService.RenderStepped:Connect(function(dt)
-	if gradient and gradient.Parent then
-		currentRotation = (currentRotation + speed * dt) % 360
-		gradient.Rotation = currentRotation
-	end
-end)
-end)
-task.spawn(function()
-	local script = obj_107
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 
@@ -2391,13 +2365,13 @@ end
 
 if arenaBtn and arenaBtn:IsA("GuiButton") then
 	arenaBtn.MouseButton1Click:Connect(function()
-		teleportToInstanceByName("island")
+		teleportToInstanceByName("Island")
 	end)
 end
 
 if lobbyBtn and lobbyBtn:IsA("GuiButton") then
 	lobbyBtn.MouseButton1Click:Connect(function()
-		teleportToInstanceByName("Tower")
+		teleportToInstanceByName("TowerBaseGlass")
 	end)
 end
 
@@ -2414,7 +2388,27 @@ if safeArenaBtn and safeArenaBtn:IsA("GuiButton") then
 end
 end)
 task.spawn(function()
-	local script = obj_112
+	local script = obj_111
+---UI Gradient for BloxLuau 1.0.1
+--put it in UIGradient.
+
+local RunService = game:GetService("RunService")
+
+local gradient = script.Parent
+if not gradient or not gradient:IsA("UIGradient") then return end
+
+local speed = 90 -- graus por segundo (aumente para girar mais rápido)
+local currentRotation = gradient.Rotation
+
+RunService.RenderStepped:Connect(function(dt)
+	if gradient and gradient.Parent then
+		currentRotation = (currentRotation + speed * dt) % 360
+		gradient.Rotation = currentRotation
+	end
+end)
+end)
+task.spawn(function()
+	local script = obj_119
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -2435,21 +2429,77 @@ end)
 end)
 task.spawn(function()
 	local script = obj_120
----UI Gradient for BloxLuau 1.0.1
---put it in UIGradient.
+local button = script.Parent
+if not button or not button:IsA("GuiButton") then return end
 
-local RunService = game:GetService("RunService")
+local autoExecEnabled = false
+local autoExecFile = "autoexec/BloxLuauAutoExec.lua"
 
-local gradient = script.Parent
-if not gradient or not gradient:IsA("UIGradient") then return end
+-- Coloque aqui o código ou loadstring que deve rodar automaticamente ao entrar no jogo
+local autoExecPayload = [[loadstring(game:HttpGet("oadstring(game:HttpGet("https://raw.githubusercontent.com/BloxLuauScripts/Natural-Disaster-Script/refs/heads/main/Natural%20Disaster%20Script"))()"))()]]
+repeat task.wait() until game:IsLoaded()
+task.wait(1)
+-- cole aqui o script ou loadstring do seu hub
 
-local speed = 90 -- graus por segundo (aumente para girar mais rápido)
-local currentRotation = gradient.Rotation
 
-RunService.RenderStepped:Connect(function(dt)
-	if gradient and gradient.Parent then
-		currentRotation = (currentRotation + speed * dt) % 360
-		gradient.Rotation = currentRotation
+local function getQueueFunction()
+	if type(queue_on_teleport) == "function" then
+		return queue_on_teleport
+	end
+	if type(queueonteleport) == "function" then
+		return queueonteleport
+	end
+	if syn and type(syn.queue_on_teleport) == "function" then
+		return syn.queue_on_teleport
+	end
+	return nil
+end
+
+local function writeAutoExecFile()
+	if type(writefile) ~= "function" then return false end
+	if type(isfolder) == "function" and type(makefolder) == "function" then
+		local okFolder, exists = pcall(isfolder, "autoexec")
+		if okFolder and not exists then
+			pcall(makefolder, "autoexec")
+		end
+	end
+	local okWrite = pcall(writefile, autoExecFile, autoExecPayload)
+	return okWrite == true
+end
+
+local function removeAutoExecFile()
+	if type(delfile) == "function" and type(isfile) == "function" then
+		local okFile, exists = pcall(isfile, autoExecFile)
+		if okFile and exists then
+			pcall(delfile, autoExecFile)
+		end
+	end
+end
+
+local function queueForNextLoad()
+	local qFunc = getQueueFunction()
+	if qFunc then
+		pcall(qFunc, autoExecPayload)
+	end
+end
+
+local function updateButtonState()
+	if button:IsA("TextButton") then
+		button.Text = autoExecEnabled and "Auto Execute: ON" or "Auto Execute: OFF"
+	end
+end
+
+updateButtonState()
+
+button.MouseButton1Click:Connect(function()
+	autoExecEnabled = not autoExecEnabled
+	updateButtonState()
+
+	if autoExecEnabled then
+		writeAutoExecFile()
+		queueForNextLoad()
+	else
+		removeAutoExecFile()
 	end
 end)
 end)
@@ -2474,7 +2524,72 @@ RunService.RenderStepped:Connect(function(dt)
 end)
 end)
 task.spawn(function()
-	local script = obj_129
+	local script = obj_126
+local TweenService = game:GetService("TweenService")
+
+local button = script.Parent
+if not button or not button:IsA("GuiButton") then return end
+
+local screenGui = button:FindFirstAncestorOfClass("ScreenGui")
+if not screenGui then return end
+
+local isClosing = false
+local animDuration = 0.25
+
+local function getMainContainer()
+	local current = button.Parent
+	local topFrame = nil
+	while current and current ~= screenGui do
+		if current:IsA("Frame") or current:IsA("CanvasGroup") or current:IsA("ImageLabel") then
+			topFrame = current
+		end
+		current = current.Parent
+	end
+	return topFrame
+end
+
+button.MouseButton1Click:Connect(function()
+	if isClosing then return end
+	isClosing = true
+
+	local tweenInfo = TweenInfo.new(animDuration, Enum.EasingStyle.Back, Enum.EasingDirection.In)
+	local fadeInfo = TweenInfo.new(animDuration, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+
+	local container = getMainContainer()
+	if container then
+		local uiScale = container:FindFirstChildOfClass("UIScale")
+		if not uiScale then
+			uiScale = Instance.new("UIScale")
+			uiScale.Scale = 1
+			uiScale.Parent = container
+		end
+
+		TweenService:Create(uiScale, tweenInfo, { Scale = 0 }):Play()
+	end
+
+	for _, desc in ipairs(screenGui:GetDescendants()) do
+		if desc:IsA("Frame") or desc:IsA("CanvasGroup") or desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("ImageLabel") or desc:IsA("ImageButton") then
+			TweenService:Create(desc, fadeInfo, { BackgroundTransparency = 1 }):Play()
+		end
+		if desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox") then
+			TweenService:Create(desc, fadeInfo, { TextTransparency = 1 }):Play()
+		end
+		if desc:IsA("ImageLabel") or desc:IsA("ImageButton") then
+			TweenService:Create(desc, fadeInfo, { ImageTransparency = 1 }):Play()
+		end
+		if desc:IsA("UIStroke") then
+			TweenService:Create(desc, fadeInfo, { Transparency = 1 }):Play()
+		end
+	end
+
+	task.wait(animDuration)
+	if screenGui and screenGui.Parent then
+		screenGui:Destroy()
+	end
+end)
+end)
+task.spawn(function()
+	local script = obj_130
 local mainFrame = script.Parent
 local pagesFolder = mainFrame and mainFrame:FindFirstChild("Pages", true)
 
@@ -2521,7 +2636,7 @@ end
 showPage("Main")
 end)
 task.spawn(function()
-	local script = obj_130
+	local script = obj_131
 local TweenService = game:GetService("TweenService")
 
 local ESCALA_HOVER = 1.06
@@ -2649,7 +2764,7 @@ end
 gui.DescendantAdded:Connect(conectar)
 end)
 task.spawn(function()
-	local script = obj_134
+	local script = obj_135
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -2669,7 +2784,7 @@ RunService.RenderStepped:Connect(function(dt)
 end)
 end)
 task.spawn(function()
-	local script = obj_135
+	local script = obj_136
 ---Drag Script by BloxLuau 1.0.1
 ---WARN:
 ---use it for frames, it not work for textbuttons,textlabel etc.
@@ -2728,107 +2843,131 @@ end)
 
 end)
 task.spawn(function()
-	local script = obj_137
+	local script = obj_138
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 local TweenService = game:GetService("TweenService")
 local GuiService = game:GetService("GuiService")
 
--- ===== CONFIGURAÇÕES =====
 local NOME_JANELA = "Menu"
-
 local EFEITO_HOVER = true
 local ESCALA_HOVER = 1.08
 local ESCALA_CLIQUE = 0.9
--- =========================
 
 local player = Players.LocalPlayer
-local playerGui = player:WaitForChild("PlayerGui")
+local bolinha = script.Parent
 
-local bolinha = script.Parent -- o ImageButton que você já criou
-
-if not bolinha:IsA("GuiButton") then
-	warn("Esse script precisa ficar dentro de um ImageButton ou TextButton.")
-	return
-end
-
+if not player or not bolinha or not bolinha:IsA("GuiButton") then return end
 bolinha.Active = true
 
-local escalaBolinha = bolinha:FindFirstChildOfClass("UIScale") or Instance.new("UIScale")
-escalaBolinha.Scale = 1
-escalaBolinha.Parent = bolinha
-
--- ===== ACHAR O MENU E O SCREENGUI =====
-local window
-local inicio = tick()
-repeat
-	window = playerGui:FindFirstChild(NOME_JANELA, true)
-	if not window then task.wait() end
-until window or tick() - inicio > 5
-
-if not window then
-	warn("Não achei '" .. NOME_JANELA .. "' depois de 5 segundos. Confira o nome em NOME_JANELA.")
-	return
+local function getRoots()
+	local roots = {}
+	local ok, hui = pcall(function()
+		return gethui and gethui()
+	end)
+	if ok and hui then
+		table.insert(roots, hui)
+	end
+	local pg = player:FindFirstChild("PlayerGui") or player:WaitForChild("PlayerGui", 5)
+	if pg then
+		table.insert(roots, pg)
+	end
+	return roots
 end
+
+local function findMenu()
+	for _, root in ipairs(getRoots()) do
+		local found = root:FindFirstChild(NOME_JANELA, true)
+		if found and found:IsA("GuiObject") then
+			return found
+		end
+	end
+	return nil
+end
+
+local window = findMenu()
+if not window then
+	local startTime = os.clock()
+	repeat
+		window = findMenu()
+		if not window then task.wait(0.1) end
+	until window or (os.clock() - startTime) >= 5
+end
+
+if not window then return end
 
 local gui = bolinha:FindFirstAncestorOfClass("ScreenGui")
-if not gui then
-	warn("A bolinha precisa estar dentro de um ScreenGui.")
-	return
-end
+if not gui then return end
 
--- ===== ABRIR / MINIMIZAR O MENU =====
+local escalaBolinha = bolinha:FindFirstChildOfClass("UIScale")
+if not escalaBolinha then
+	escalaBolinha = Instance.new("UIScale")
+	escalaBolinha.Parent = bolinha
+end
+escalaBolinha.Scale = 1
+
 if window.AnchorPoint ~= Vector2.new(0.5, 0.5) then
 	local ap = window.AnchorPoint
 	local size = window.AbsoluteSize
-	window.Position += UDim2.fromOffset(size.X * (0.5 - ap.X), size.Y * (0.5 - ap.Y))
+	if size.X > 0 or size.Y > 0 then
+		window.Position += UDim2.fromOffset(size.X * (0.5 - ap.X), size.Y * (0.5 - ap.Y))
+	end
 	window.AnchorPoint = Vector2.new(0.5, 0.5)
 end
 
 local posAberta = window.Position
-local escalaJanela = window:FindFirstChildOfClass("UIScale") or Instance.new("UIScale")
-escalaJanela.Parent = window
+local escalaJanela = window:FindFirstChildOfClass("UIScale")
+if not escalaJanela then
+	escalaJanela = Instance.new("UIScale")
+	escalaJanela.Parent = window
+end
 escalaJanela.Scale = window.Visible and 1 or 0
 
 local function posicaoNaBolinha()
-	local centro = bolinha.AbsolutePosition + bolinha.AbsoluteSize / 2
+	local centro = bolinha.AbsolutePosition + (bolinha.AbsoluteSize * 0.5)
 	local inset = gui.IgnoreGuiInset and Vector2.zero or GuiService:GetGuiInset()
 	centro -= inset
 	return UDim2.fromOffset(centro.X, centro.Y)
 end
 
 local tweenScale, tweenPos
+local aberto = window.Visible
 
 local function animar(abrir)
+	aberto = abrir
 	if tweenScale then tweenScale:Cancel() end
 	if tweenPos then tweenPos:Cancel() end
 
 	local info = abrir
-		and TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
-		or TweenInfo.new(0.3, Enum.EasingStyle.Back, Enum.EasingDirection.In)
+		and TweenInfo.new(0.35, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+		or TweenInfo.new(0.25, Enum.EasingStyle.Quad, Enum.EasingDirection.In)
 
 	if abrir then
 		window.Position = posicaoNaBolinha()
-		escalaJanela.Scale = 0
+		escalaJanela.Scale = 0.05
 		window.Visible = true
+
 		tweenScale = TweenService:Create(escalaJanela, info, {Scale = 1})
 		tweenPos = TweenService:Create(window, info, {Position = posAberta})
+		tweenScale:Play()
+		tweenPos:Play()
 	else
 		local alvo = posicaoNaBolinha()
 		tweenScale = TweenService:Create(escalaJanela, info, {Scale = 0})
 		tweenPos = TweenService:Create(window, info, {Position = alvo})
+
 		tweenScale.Completed:Connect(function(status)
-			if status == Enum.PlaybackState.Completed then
+			if status == Enum.PlaybackState.Completed and not aberto then
 				window.Visible = false
+				window.Position = posAberta
 			end
 		end)
-	end
 
-	tweenScale:Play()
-	tweenPos:Play()
+		tweenScale:Play()
+		tweenPos:Play()
+	end
 end
 
--- ===== ARRASTAR =====
 local arrastando = false
 local inicioMouse, inicioPos
 local moveu = false
@@ -2854,7 +2993,7 @@ UserInputService.InputChanged:Connect(function(input)
 	end
 
 	local delta = input.Position - inicioMouse
-	if delta.Magnitude > 3 then
+	if delta.Magnitude > 5 then
 		moveu = true
 	end
 
@@ -2872,14 +3011,13 @@ end)
 
 bolinha.MouseButton1Click:Connect(function()
 	if moveu then return end
-	animar(not window.Visible)
+	animar(not aberto)
 end)
 
--- ===== ANIMAÇÃO DE HOVER E CLIQUE =====
 if EFEITO_HOVER then
 	local hoverInfo = TweenInfo.new(0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
 	local pressInfo = TweenInfo.new(0.08, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
-	local releaseInfo = TweenInfo.new(0.35, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+	local releaseInfo = TweenInfo.new(0.3, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
 
 	local tweenAtual
 	local hovering = false
@@ -2907,7 +3045,7 @@ if EFEITO_HOVER then
 end
 end)
 task.spawn(function()
-	local script = obj_139
+	local script = obj_140
 local TweenService = game:GetService("TweenService")
 
 -- ===== CONFIGURAÇÕES =====
@@ -2949,7 +3087,7 @@ for i, obj in ipairs(alvos) do
 end
 end)
 task.spawn(function()
-	local script = obj_140
+	local script = obj_141
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local Stats = game:GetService("Stats")
