@@ -318,7 +318,6 @@ obj_47.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_47.BorderSizePixel = 0
 obj_47.Position = UDim2.new(0.18871977925300598, 0, 0.1450381726026535, 0)
 obj_47.Size = UDim2.new(0, 369, 0, 232)
-obj_47.Visible = false
 obj_47.Name = "Troll"
 obj_47.Parent = obj_26
 local obj_48 = Instance.new("TextLabel")
@@ -376,498 +375,501 @@ obj_54.Rotation = -50
 obj_54.Parent = obj_53
 local obj_55 = Instance.new("LocalScript")
 obj_55.Parent = obj_54
-local obj_56 = Instance.new("TextButton")
-obj_56.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_56.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_56.BorderSizePixel = 0
-obj_56.Size = UDim2.new(0, 361, 0, 19)
-obj_56.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_56.Text = "Jerk"
-obj_56.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_56.TextScaled = true
-obj_56.TextSize = 14
-obj_56.TextWrapped = true
-obj_56.Name = "jerk"
-obj_56.Parent = obj_49
-local obj_57 = Instance.new("UICorner")
-obj_57.CornerRadius = UDim.new(0, 5)
-obj_57.Parent = obj_56
-local obj_58 = Instance.new("UIStroke")
-obj_58.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_58.Color = Color3.fromRGB(255, 255, 255)
-obj_58.Thickness = 4
-obj_58.Parent = obj_56
-local obj_59 = Instance.new("UIGradient")
-obj_59.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_59.Rotation = -50
-obj_59.Parent = obj_58
-local obj_60 = Instance.new("LocalScript")
+local obj_56 = Instance.new("LocalScript")
+obj_56.Parent = obj_51
+local obj_57 = Instance.new("TextButton")
+obj_57.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_57.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_57.BorderSizePixel = 0
+obj_57.Size = UDim2.new(0, 361, 0, 19)
+obj_57.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_57.Text = "Jerk"
+obj_57.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_57.TextScaled = true
+obj_57.TextSize = 14
+obj_57.TextWrapped = true
+obj_57.Name = "jerk"
+obj_57.Parent = obj_49
+local obj_58 = Instance.new("UICorner")
+obj_58.CornerRadius = UDim.new(0, 5)
+obj_58.Parent = obj_57
+local obj_59 = Instance.new("UIStroke")
+obj_59.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_59.Color = Color3.fromRGB(255, 255, 255)
+obj_59.Thickness = 4
+obj_59.Parent = obj_57
+local obj_60 = Instance.new("UIGradient")
+obj_60.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_60.Rotation = -50
 obj_60.Parent = obj_59
-local obj_61 = Instance.new("TextButton")
-obj_61.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_61.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_61.BorderSizePixel = 0
-obj_61.Size = UDim2.new(0, 361, 0, 19)
-obj_61.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_61.Text = "Bang"
-obj_61.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_61.TextScaled = true
-obj_61.TextSize = 14
-obj_61.TextWrapped = true
-obj_61.Name = "bang"
-obj_61.Parent = obj_49
-local obj_62 = Instance.new("UICorner")
-obj_62.CornerRadius = UDim.new(0, 5)
-obj_62.Parent = obj_61
-local obj_63 = Instance.new("UIStroke")
-obj_63.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_63.Color = Color3.fromRGB(255, 255, 255)
-obj_63.Thickness = 4
-obj_63.Parent = obj_61
-local obj_64 = Instance.new("UIGradient")
-obj_64.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_64.Rotation = -50
-obj_64.Parent = obj_63
-local obj_65 = Instance.new("LocalScript")
+local obj_61 = Instance.new("LocalScript")
+obj_61.Parent = obj_60
+local obj_62 = Instance.new("TextButton")
+obj_62.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_62.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_62.BorderSizePixel = 0
+obj_62.Size = UDim2.new(0, 361, 0, 19)
+obj_62.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_62.Text = "Bang"
+obj_62.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_62.TextScaled = true
+obj_62.TextSize = 14
+obj_62.TextWrapped = true
+obj_62.Name = "bang"
+obj_62.Parent = obj_49
+local obj_63 = Instance.new("UICorner")
+obj_63.CornerRadius = UDim.new(0, 5)
+obj_63.Parent = obj_62
+local obj_64 = Instance.new("UIStroke")
+obj_64.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_64.Color = Color3.fromRGB(255, 255, 255)
+obj_64.Thickness = 4
+obj_64.Parent = obj_62
+local obj_65 = Instance.new("UIGradient")
+obj_65.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_65.Rotation = -50
 obj_65.Parent = obj_64
 local obj_66 = Instance.new("LocalScript")
-obj_66.Name = "TrollManager"
-obj_66.Parent = obj_49
-local obj_67 = Instance.new("TextButton")
-obj_67.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_67.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_67.BorderSizePixel = 0
-obj_67.Size = UDim2.new(0, 361, 0, 19)
-obj_67.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_67.Text = "Emote [FE]"
-obj_67.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_67.TextScaled = true
-obj_67.TextSize = 14
-obj_67.TextWrapped = true
-obj_67.Name = "Emotes FE"
+obj_66.Parent = obj_65
+local obj_67 = Instance.new("LocalScript")
+obj_67.Name = "TrollManager"
 obj_67.Parent = obj_49
-local obj_68 = Instance.new("UICorner")
-obj_68.CornerRadius = UDim.new(0, 5)
-obj_68.Parent = obj_67
-local obj_69 = Instance.new("UIStroke")
-obj_69.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_69.Color = Color3.fromRGB(255, 255, 255)
-obj_69.Thickness = 4
-obj_69.Parent = obj_67
-local obj_70 = Instance.new("UIGradient")
-obj_70.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_70.Rotation = -50
-obj_70.Parent = obj_69
-local obj_71 = Instance.new("LocalScript")
+local obj_68 = Instance.new("TextButton")
+obj_68.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_68.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_68.BorderSizePixel = 0
+obj_68.Size = UDim2.new(0, 361, 0, 19)
+obj_68.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_68.Text = "Emote [FE]"
+obj_68.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_68.TextScaled = true
+obj_68.TextSize = 14
+obj_68.TextWrapped = true
+obj_68.Name = "Emotes FE"
+obj_68.Parent = obj_49
+local obj_69 = Instance.new("UICorner")
+obj_69.CornerRadius = UDim.new(0, 5)
+obj_69.Parent = obj_68
+local obj_70 = Instance.new("UIStroke")
+obj_70.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_70.Color = Color3.fromRGB(255, 255, 255)
+obj_70.Thickness = 4
+obj_70.Parent = obj_68
+local obj_71 = Instance.new("UIGradient")
+obj_71.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_71.Rotation = -50
 obj_71.Parent = obj_70
-local obj_72 = Instance.new("TextButton")
-obj_72.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_72.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_72.BorderSizePixel = 0
-obj_72.Size = UDim2.new(0, 361, 0, 19)
-obj_72.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_72.Text = "Touch Fling"
-obj_72.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_72.TextScaled = true
-obj_72.TextSize = 14
-obj_72.TextWrapped = true
-obj_72.Name = "touch fling"
-obj_72.Parent = obj_49
-local obj_73 = Instance.new("UICorner")
-obj_73.CornerRadius = UDim.new(0, 5)
-obj_73.Parent = obj_72
-local obj_74 = Instance.new("UIStroke")
-obj_74.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_74.Color = Color3.fromRGB(255, 255, 255)
-obj_74.Thickness = 4
-obj_74.Parent = obj_72
-local obj_75 = Instance.new("UIGradient")
-obj_75.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_75.Rotation = -50
-obj_75.Parent = obj_74
-local obj_76 = Instance.new("LocalScript")
+local obj_72 = Instance.new("LocalScript")
+obj_72.Parent = obj_71
+local obj_73 = Instance.new("TextButton")
+obj_73.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_73.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_73.BorderSizePixel = 0
+obj_73.Size = UDim2.new(0, 361, 0, 19)
+obj_73.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_73.Text = "Touch Fling"
+obj_73.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_73.TextScaled = true
+obj_73.TextSize = 14
+obj_73.TextWrapped = true
+obj_73.Name = "touch fling"
+obj_73.Parent = obj_49
+local obj_74 = Instance.new("UICorner")
+obj_74.CornerRadius = UDim.new(0, 5)
+obj_74.Parent = obj_73
+local obj_75 = Instance.new("UIStroke")
+obj_75.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_75.Color = Color3.fromRGB(255, 255, 255)
+obj_75.Thickness = 4
+obj_75.Parent = obj_73
+local obj_76 = Instance.new("UIGradient")
+obj_76.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_76.Rotation = -50
 obj_76.Parent = obj_75
-local obj_77 = Instance.new("Frame")
-obj_77.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-obj_77.BackgroundTransparency = 1
-obj_77.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_77.BorderSizePixel = 0
-obj_77.Position = UDim2.new(0.2386121153831482, 0, 0.17175573110580444, 0)
-obj_77.Size = UDim2.new(0, 332, 0, 216)
-obj_77.Name = "Tools"
-obj_77.Parent = obj_26
-local obj_78 = Instance.new("TextLabel")
+local obj_77 = Instance.new("LocalScript")
+obj_77.Parent = obj_76
+local obj_78 = Instance.new("Frame")
 obj_78.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 obj_78.BackgroundTransparency = 1
 obj_78.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_78.BorderSizePixel = 0
-obj_78.Position = UDim2.new(-0.056041207164525986, 0, -0.0026486713904887438, 0)
-obj_78.Size = UDim2.new(0, 361, 0, 24)
-obj_78.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_78.Text = "Tools"
-obj_78.TextColor3 = Color3.fromRGB(95, 0, 0)
-obj_78.TextScaled = true
-obj_78.TextSize = 17
-obj_78.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
-obj_78.TextWrapped = true
-obj_78.Parent = obj_77
-local obj_79 = Instance.new("Frame")
+obj_78.Position = UDim2.new(0.2386121153831482, 0, 0.17175573110580444, 0)
+obj_78.Size = UDim2.new(0, 332, 0, 216)
+obj_78.Visible = false
+obj_78.Name = "Tools"
+obj_78.Parent = obj_26
+local obj_79 = Instance.new("TextLabel")
 obj_79.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 obj_79.BackgroundTransparency = 1
 obj_79.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_79.BorderSizePixel = 0
-obj_79.Position = UDim2.new(0.008020883426070213, 0, 0.14020849764347076, 0)
-obj_79.Size = UDim2.new(0, 343, 0, 175)
-obj_79.Parent = obj_77
-local obj_80 = Instance.new("UIListLayout")
-obj_80.Padding = UDim.new(0, 15)
-obj_80.SortOrder = Enum.SortOrder.LayoutOrder
-obj_80.Parent = obj_79
-local obj_81 = Instance.new("TextButton")
-obj_81.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_81.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_81.BorderSizePixel = 0
-obj_81.Position = UDim2.new(0.029972752556204796, 0, 0.2571428716182709, 0)
-obj_81.Size = UDim2.new(0, 315, 0, 32)
-obj_81.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_81.Text = "Telekinesis"
-obj_81.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_81.TextScaled = true
-obj_81.TextSize = 14
-obj_81.TextWrapped = true
-obj_81.Name = "TELEKINESIS"
-obj_81.Parent = obj_79
-local obj_82 = Instance.new("UICorner")
-obj_82.CornerRadius = UDim.new(0, 5)
-obj_82.Parent = obj_81
-local obj_83 = Instance.new("UIStroke")
-obj_83.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_83.Color = Color3.fromRGB(255, 255, 255)
-obj_83.Thickness = 4
-obj_83.Parent = obj_81
-local obj_84 = Instance.new("UIGradient")
-obj_84.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_84.Rotation = -50
-obj_84.Parent = obj_83
-local obj_85 = Instance.new("LocalScript")
+obj_79.Position = UDim2.new(-0.056041207164525986, 0, -0.0026486713904887438, 0)
+obj_79.Size = UDim2.new(0, 361, 0, 24)
+obj_79.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_79.Text = "Tools"
+obj_79.TextColor3 = Color3.fromRGB(95, 0, 0)
+obj_79.TextScaled = true
+obj_79.TextSize = 17
+obj_79.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
+obj_79.TextWrapped = true
+obj_79.Parent = obj_78
+local obj_80 = Instance.new("Frame")
+obj_80.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+obj_80.BackgroundTransparency = 1
+obj_80.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_80.BorderSizePixel = 0
+obj_80.Position = UDim2.new(0.008020883426070213, 0, 0.14020849764347076, 0)
+obj_80.Size = UDim2.new(0, 343, 0, 175)
+obj_80.Parent = obj_78
+local obj_81 = Instance.new("UIListLayout")
+obj_81.Padding = UDim.new(0, 15)
+obj_81.SortOrder = Enum.SortOrder.LayoutOrder
+obj_81.Parent = obj_80
+local obj_82 = Instance.new("TextButton")
+obj_82.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_82.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_82.BorderSizePixel = 0
+obj_82.Position = UDim2.new(0.029972752556204796, 0, 0.2571428716182709, 0)
+obj_82.Size = UDim2.new(0, 315, 0, 32)
+obj_82.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_82.Text = "Telekinesis"
+obj_82.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_82.TextScaled = true
+obj_82.TextSize = 14
+obj_82.TextWrapped = true
+obj_82.Name = "TELEKINESIS"
+obj_82.Parent = obj_80
+local obj_83 = Instance.new("UICorner")
+obj_83.CornerRadius = UDim.new(0, 5)
+obj_83.Parent = obj_82
+local obj_84 = Instance.new("UIStroke")
+obj_84.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_84.Color = Color3.fromRGB(255, 255, 255)
+obj_84.Thickness = 4
+obj_84.Parent = obj_82
+local obj_85 = Instance.new("UIGradient")
+obj_85.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_85.Rotation = -50
 obj_85.Parent = obj_84
 local obj_86 = Instance.new("LocalScript")
-obj_86.Parent = obj_81
-local obj_87 = Instance.new("TextButton")
-obj_87.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_87.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_87.BorderSizePixel = 0
-obj_87.Size = UDim2.new(0, 315, 0, 33)
-obj_87.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_87.Text = "TP Tool"
-obj_87.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_87.TextScaled = true
-obj_87.TextSize = 14
-obj_87.TextWrapped = true
-obj_87.Name = "TpTool"
-obj_87.Parent = obj_79
-local obj_88 = Instance.new("UICorner")
-obj_88.CornerRadius = UDim.new(0, 5)
-obj_88.Parent = obj_87
-local obj_89 = Instance.new("UIStroke")
-obj_89.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_89.Color = Color3.fromRGB(255, 255, 255)
-obj_89.Thickness = 4
-obj_89.Parent = obj_87
-local obj_90 = Instance.new("UIGradient")
-obj_90.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_90.Rotation = -50
-obj_90.Parent = obj_89
-local obj_91 = Instance.new("LocalScript")
+obj_86.Parent = obj_85
+local obj_87 = Instance.new("LocalScript")
+obj_87.Parent = obj_82
+local obj_88 = Instance.new("TextButton")
+obj_88.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_88.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_88.BorderSizePixel = 0
+obj_88.Size = UDim2.new(0, 315, 0, 33)
+obj_88.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_88.Text = "TP Tool"
+obj_88.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_88.TextScaled = true
+obj_88.TextSize = 14
+obj_88.TextWrapped = true
+obj_88.Name = "TpTool"
+obj_88.Parent = obj_80
+local obj_89 = Instance.new("UICorner")
+obj_89.CornerRadius = UDim.new(0, 5)
+obj_89.Parent = obj_88
+local obj_90 = Instance.new("UIStroke")
+obj_90.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_90.Color = Color3.fromRGB(255, 255, 255)
+obj_90.Thickness = 4
+obj_90.Parent = obj_88
+local obj_91 = Instance.new("UIGradient")
+obj_91.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_91.Rotation = -50
 obj_91.Parent = obj_90
 local obj_92 = Instance.new("LocalScript")
-obj_92.Parent = obj_87
-local obj_93 = Instance.new("Frame")
-obj_93.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-obj_93.BackgroundTransparency = 1
-obj_93.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_93.BorderSizePixel = 0
-obj_93.Position = UDim2.new(0.18438178300857544, 0, 0.17175573110580444, 0)
-obj_93.Size = UDim2.new(0, 374, 0, 217)
-obj_93.Visible = false
-obj_93.Name = "Teleport"
-obj_93.Parent = obj_26
+obj_92.Parent = obj_91
+local obj_93 = Instance.new("LocalScript")
+obj_93.Parent = obj_88
 local obj_94 = Instance.new("Frame")
 obj_94.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 obj_94.BackgroundTransparency = 1
 obj_94.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_94.BorderSizePixel = 0
-obj_94.Position = UDim2.new(0.06951871514320374, 0, 0.1632499098777771, 0)
-obj_94.Size = UDim2.new(0, 370, 0, 180)
-obj_94.Parent = obj_93
-local obj_95 = Instance.new("TextButton")
-obj_95.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_94.Position = UDim2.new(0.18438178300857544, 0, 0.17175573110580444, 0)
+obj_94.Size = UDim2.new(0, 374, 0, 217)
+obj_94.Visible = false
+obj_94.Name = "Teleport"
+obj_94.Parent = obj_26
+local obj_95 = Instance.new("Frame")
+obj_95.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+obj_95.BackgroundTransparency = 1
 obj_95.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_95.BorderSizePixel = 0
-obj_95.Size = UDim2.new(0, 319, 0, 30)
-obj_95.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_95.Text = "Teleport to arena"
-obj_95.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_95.TextScaled = true
-obj_95.TextSize = 14
-obj_95.TextWrapped = true
-obj_95.Name = "Teleport to arena"
+obj_95.Position = UDim2.new(0.06951871514320374, 0, 0.1632499098777771, 0)
+obj_95.Size = UDim2.new(0, 370, 0, 180)
 obj_95.Parent = obj_94
-local obj_96 = Instance.new("UICorner")
-obj_96.CornerRadius = UDim.new(0, 5)
+local obj_96 = Instance.new("TextButton")
+obj_96.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_96.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_96.BorderSizePixel = 0
+obj_96.Size = UDim2.new(0, 319, 0, 30)
+obj_96.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_96.Text = "Teleport to arena"
+obj_96.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_96.TextScaled = true
+obj_96.TextSize = 14
+obj_96.TextWrapped = true
+obj_96.Name = "Teleport to arena"
 obj_96.Parent = obj_95
-local obj_97 = Instance.new("UIStroke")
-obj_97.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_97.Color = Color3.fromRGB(255, 255, 255)
-obj_97.Thickness = 4
-obj_97.Parent = obj_95
-local obj_98 = Instance.new("UIGradient")
-obj_98.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_98.Rotation = -50
-obj_98.Parent = obj_97
-local obj_99 = Instance.new("LocalScript")
+local obj_97 = Instance.new("UICorner")
+obj_97.CornerRadius = UDim.new(0, 5)
+obj_97.Parent = obj_96
+local obj_98 = Instance.new("UIStroke")
+obj_98.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_98.Color = Color3.fromRGB(255, 255, 255)
+obj_98.Thickness = 4
+obj_98.Parent = obj_96
+local obj_99 = Instance.new("UIGradient")
+obj_99.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_99.Rotation = -50
 obj_99.Parent = obj_98
-local obj_100 = Instance.new("UIListLayout")
-obj_100.Padding = UDim.new(0, 15)
-obj_100.SortOrder = Enum.SortOrder.LayoutOrder
-obj_100.Parent = obj_94
-local obj_101 = Instance.new("TextButton")
-obj_101.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_101.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_101.BorderSizePixel = 0
-obj_101.Position = UDim2.new(0, 0, 0.25, 0)
-obj_101.Size = UDim2.new(0, 319, 0, 30)
-obj_101.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_101.Text = "Teleport to lobby"
-obj_101.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_101.TextScaled = true
-obj_101.TextSize = 14
-obj_101.TextWrapped = true
-obj_101.Name = "Teleport to lobby"
-obj_101.Parent = obj_94
-local obj_102 = Instance.new("UICorner")
-obj_102.CornerRadius = UDim.new(0, 5)
-obj_102.Parent = obj_101
-local obj_103 = Instance.new("UIStroke")
-obj_103.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_103.Color = Color3.fromRGB(255, 255, 255)
-obj_103.Thickness = 4
-obj_103.Parent = obj_101
-local obj_104 = Instance.new("UIGradient")
-obj_104.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_104.Rotation = -50
-obj_104.Parent = obj_103
-local obj_105 = Instance.new("LocalScript")
+local obj_100 = Instance.new("LocalScript")
+obj_100.Parent = obj_99
+local obj_101 = Instance.new("UIListLayout")
+obj_101.Padding = UDim.new(0, 15)
+obj_101.SortOrder = Enum.SortOrder.LayoutOrder
+obj_101.Parent = obj_95
+local obj_102 = Instance.new("TextButton")
+obj_102.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_102.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_102.BorderSizePixel = 0
+obj_102.Position = UDim2.new(0, 0, 0.25, 0)
+obj_102.Size = UDim2.new(0, 319, 0, 30)
+obj_102.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_102.Text = "Teleport to lobby"
+obj_102.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_102.TextScaled = true
+obj_102.TextSize = 14
+obj_102.TextWrapped = true
+obj_102.Name = "Teleport to lobby"
+obj_102.Parent = obj_95
+local obj_103 = Instance.new("UICorner")
+obj_103.CornerRadius = UDim.new(0, 5)
+obj_103.Parent = obj_102
+local obj_104 = Instance.new("UIStroke")
+obj_104.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_104.Color = Color3.fromRGB(255, 255, 255)
+obj_104.Thickness = 4
+obj_104.Parent = obj_102
+local obj_105 = Instance.new("UIGradient")
+obj_105.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_105.Rotation = -50
 obj_105.Parent = obj_104
 local obj_106 = Instance.new("LocalScript")
-obj_106.Name = "TeleportManager"
-obj_106.Parent = obj_94
-local obj_107 = Instance.new("TextButton")
-obj_107.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_107.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_107.BorderSizePixel = 0
-obj_107.Position = UDim2.new(0, 0, 0.5, 0)
-obj_107.Size = UDim2.new(0, 319, 0, 30)
-obj_107.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_107.Text = "Teleport to safe arena"
-obj_107.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_107.TextScaled = true
-obj_107.TextSize = 14
-obj_107.TextWrapped = true
-obj_107.Name = "Teleport to safe arena"
-obj_107.Parent = obj_94
-local obj_108 = Instance.new("UICorner")
-obj_108.CornerRadius = UDim.new(0, 5)
-obj_108.Parent = obj_107
-local obj_109 = Instance.new("UIStroke")
-obj_109.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_109.Color = Color3.fromRGB(255, 255, 255)
-obj_109.Thickness = 4
-obj_109.Parent = obj_107
-local obj_110 = Instance.new("UIGradient")
-obj_110.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_110.Rotation = -50
-obj_110.Parent = obj_109
-local obj_111 = Instance.new("LocalScript")
+obj_106.Parent = obj_105
+local obj_107 = Instance.new("LocalScript")
+obj_107.Name = "TeleportManager"
+obj_107.Parent = obj_95
+local obj_108 = Instance.new("TextButton")
+obj_108.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_108.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_108.BorderSizePixel = 0
+obj_108.Position = UDim2.new(0, 0, 0.5, 0)
+obj_108.Size = UDim2.new(0, 319, 0, 30)
+obj_108.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_108.Text = "Teleport to safe arena"
+obj_108.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_108.TextScaled = true
+obj_108.TextSize = 14
+obj_108.TextWrapped = true
+obj_108.Name = "Teleport to safe arena"
+obj_108.Parent = obj_95
+local obj_109 = Instance.new("UICorner")
+obj_109.CornerRadius = UDim.new(0, 5)
+obj_109.Parent = obj_108
+local obj_110 = Instance.new("UIStroke")
+obj_110.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_110.Color = Color3.fromRGB(255, 255, 255)
+obj_110.Thickness = 4
+obj_110.Parent = obj_108
+local obj_111 = Instance.new("UIGradient")
+obj_111.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_111.Rotation = -50
 obj_111.Parent = obj_110
-local obj_112 = Instance.new("TextLabel")
-obj_112.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-obj_112.BackgroundTransparency = 1
-obj_112.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_112.BorderSizePixel = 0
-obj_112.Position = UDim2.new(0.010803712531924248, 0, -0.002648700727149844, 0)
-obj_112.Size = UDim2.new(0, 361, 0, 24)
-obj_112.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_112.Text = "Teleport"
-obj_112.TextColor3 = Color3.fromRGB(95, 0, 0)
-obj_112.TextScaled = true
-obj_112.TextSize = 17
-obj_112.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
-obj_112.TextWrapped = true
-obj_112.Parent = obj_93
-local obj_113 = Instance.new("Frame")
+local obj_112 = Instance.new("LocalScript")
+obj_112.Parent = obj_111
+local obj_113 = Instance.new("TextLabel")
 obj_113.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 obj_113.BackgroundTransparency = 1
 obj_113.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_113.BorderSizePixel = 0
-obj_113.Position = UDim2.new(0.18438178300857544, 0, 0.1335877925157547, 0)
-obj_113.Size = UDim2.new(0, 370, 0, 227)
-obj_113.Visible = false
-obj_113.Name = "Config"
-obj_113.Parent = obj_26
+obj_113.Position = UDim2.new(0.010803712531924248, 0, -0.002648700727149844, 0)
+obj_113.Size = UDim2.new(0, 361, 0, 24)
+obj_113.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_113.Text = "Teleport"
+obj_113.TextColor3 = Color3.fromRGB(95, 0, 0)
+obj_113.TextScaled = true
+obj_113.TextSize = 17
+obj_113.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
+obj_113.TextWrapped = true
+obj_113.Parent = obj_94
 local obj_114 = Instance.new("Frame")
 obj_114.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 obj_114.BackgroundTransparency = 1
 obj_114.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_114.BorderSizePixel = 0
-obj_114.Position = UDim2.new(0.09459459781646729, 0, 0.013215859420597553, 0)
-obj_114.Size = UDim2.new(0, 300, 0, 224)
-obj_114.Parent = obj_113
-local obj_115 = Instance.new("TextButton")
-obj_115.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_114.Position = UDim2.new(0.18438178300857544, 0, 0.1335877925157547, 0)
+obj_114.Size = UDim2.new(0, 370, 0, 227)
+obj_114.Visible = false
+obj_114.Name = "Config"
+obj_114.Parent = obj_26
+local obj_115 = Instance.new("Frame")
+obj_115.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+obj_115.BackgroundTransparency = 1
 obj_115.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_115.BorderSizePixel = 0
-obj_115.Position = UDim2.new(0, 0, 0.18888889253139496, 0)
-obj_115.Size = UDim2.new(0, 299, 0, 30)
-obj_115.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_115.Text = "Auto Execute"
-obj_115.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_115.TextScaled = true
-obj_115.TextSize = 14
-obj_115.TextWrapped = true
-obj_115.Name = "Auto Execute"
+obj_115.Position = UDim2.new(0.09459459781646729, 0, 0.013215859420597553, 0)
+obj_115.Size = UDim2.new(0, 300, 0, 224)
 obj_115.Parent = obj_114
-local obj_116 = Instance.new("UICorner")
-obj_116.CornerRadius = UDim.new(0, 5)
+local obj_116 = Instance.new("TextButton")
+obj_116.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_116.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_116.BorderSizePixel = 0
+obj_116.Position = UDim2.new(0, 0, 0.18888889253139496, 0)
+obj_116.Size = UDim2.new(0, 299, 0, 30)
+obj_116.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_116.Text = "Auto Execute"
+obj_116.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_116.TextScaled = true
+obj_116.TextSize = 14
+obj_116.TextWrapped = true
+obj_116.Name = "Auto Execute"
 obj_116.Parent = obj_115
-local obj_117 = Instance.new("UIStroke")
-obj_117.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_117.Color = Color3.fromRGB(255, 255, 255)
-obj_117.Thickness = 4
-obj_117.Parent = obj_115
-local obj_118 = Instance.new("UIGradient")
-obj_118.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_118.Rotation = -50
-obj_118.Parent = obj_117
-local obj_119 = Instance.new("LocalScript")
+local obj_117 = Instance.new("UICorner")
+obj_117.CornerRadius = UDim.new(0, 5)
+obj_117.Parent = obj_116
+local obj_118 = Instance.new("UIStroke")
+obj_118.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_118.Color = Color3.fromRGB(255, 255, 255)
+obj_118.Thickness = 4
+obj_118.Parent = obj_116
+local obj_119 = Instance.new("UIGradient")
+obj_119.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_119.Rotation = -50
 obj_119.Parent = obj_118
 local obj_120 = Instance.new("LocalScript")
-obj_120.Parent = obj_115
-local obj_121 = Instance.new("TextButton")
-obj_121.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_121.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_121.BorderSizePixel = 0
-obj_121.Position = UDim2.new(-0.0027027027681469917, 0, 0.3853173851966858, 0)
-obj_121.Size = UDim2.new(0, 300, 0, 30)
-obj_121.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_121.Text = "Destroy GUI"
-obj_121.TextColor3 = Color3.fromRGB(90, 0, 0)
-obj_121.TextScaled = true
-obj_121.TextSize = 14
-obj_121.TextWrapped = true
-obj_121.Name = "DestroyGUI"
-obj_121.Parent = obj_114
-local obj_122 = Instance.new("UICorner")
-obj_122.CornerRadius = UDim.new(0, 5)
-obj_122.Parent = obj_121
-local obj_123 = Instance.new("UIStroke")
-obj_123.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_123.Color = Color3.fromRGB(255, 255, 255)
-obj_123.Thickness = 4
-obj_123.Parent = obj_121
-local obj_124 = Instance.new("UIGradient")
-obj_124.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_124.Rotation = -50
-obj_124.Parent = obj_123
-local obj_125 = Instance.new("LocalScript")
+obj_120.Parent = obj_119
+local obj_121 = Instance.new("LocalScript")
+obj_121.Parent = obj_116
+local obj_122 = Instance.new("TextButton")
+obj_122.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_122.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_122.BorderSizePixel = 0
+obj_122.Position = UDim2.new(-0.0027027027681469917, 0, 0.3853173851966858, 0)
+obj_122.Size = UDim2.new(0, 300, 0, 30)
+obj_122.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_122.Text = "Destroy GUI"
+obj_122.TextColor3 = Color3.fromRGB(90, 0, 0)
+obj_122.TextScaled = true
+obj_122.TextSize = 14
+obj_122.TextWrapped = true
+obj_122.Name = "DestroyGUI"
+obj_122.Parent = obj_115
+local obj_123 = Instance.new("UICorner")
+obj_123.CornerRadius = UDim.new(0, 5)
+obj_123.Parent = obj_122
+local obj_124 = Instance.new("UIStroke")
+obj_124.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_124.Color = Color3.fromRGB(255, 255, 255)
+obj_124.Thickness = 4
+obj_124.Parent = obj_122
+local obj_125 = Instance.new("UIGradient")
+obj_125.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_125.Rotation = -50
 obj_125.Parent = obj_124
 local obj_126 = Instance.new("LocalScript")
-obj_126.Parent = obj_121
-local obj_127 = Instance.new("TextLabel")
-obj_127.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-obj_127.BackgroundTransparency = 1
-obj_127.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_127.BorderSizePixel = 0
-obj_127.Position = UDim2.new(0.00013741158181801438, 0, 0.032593581825494766, 0)
-obj_127.Size = UDim2.new(0, 361, 0, 24)
-obj_127.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
-obj_127.Text = "Config"
-obj_127.TextColor3 = Color3.fromRGB(95, 0, 0)
-obj_127.TextScaled = true
-obj_127.TextSize = 17
-obj_127.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
-obj_127.TextWrapped = true
-obj_127.Parent = obj_113
-local obj_128 = Instance.new("TextButton")
-obj_128.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_126.Parent = obj_125
+local obj_127 = Instance.new("LocalScript")
+obj_127.Parent = obj_122
+local obj_128 = Instance.new("TextLabel")
+obj_128.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+obj_128.BackgroundTransparency = 1
 obj_128.BorderColor3 = Color3.fromRGB(0, 0, 0)
 obj_128.BorderSizePixel = 0
-obj_128.Position = UDim2.new(-0.0004569605807773769, 0, 0.5813512206077576, 0)
-obj_128.Size = UDim2.new(0, 82, 0, 28)
+obj_128.Position = UDim2.new(0.00013741158181801438, 0, 0.032593581825494766, 0)
+obj_128.Size = UDim2.new(0, 361, 0, 24)
 obj_128.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
 obj_128.Text = "Config"
-obj_128.TextColor3 = Color3.fromRGB(81, 0, 0)
-obj_128.TextSize = 21
+obj_128.TextColor3 = Color3.fromRGB(95, 0, 0)
+obj_128.TextScaled = true
+obj_128.TextSize = 17
+obj_128.TextStrokeColor3 = Color3.fromRGB(120, 0, 0)
 obj_128.TextWrapped = true
-obj_128.Name = "5"
-obj_128.Parent = obj_2
-local obj_129 = Instance.new("UIStroke")
-obj_129.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_129.Color = Color3.fromRGB(99, 9, 2)
-obj_129.Thickness = 2
-obj_129.Parent = obj_128
-local obj_130 = Instance.new("LocalScript")
-obj_130.Name = "PagesManager"
-obj_130.Parent = obj_2
+obj_128.Parent = obj_114
+local obj_129 = Instance.new("TextButton")
+obj_129.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_129.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_129.BorderSizePixel = 0
+obj_129.Position = UDim2.new(-0.0004569605807773769, 0, 0.5813512206077576, 0)
+obj_129.Size = UDim2.new(0, 82, 0, 28)
+obj_129.FontFace = Font.new("rbxasset://fonts/families/Merriweather.json", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+obj_129.Text = "Config"
+obj_129.TextColor3 = Color3.fromRGB(81, 0, 0)
+obj_129.TextSize = 21
+obj_129.TextWrapped = true
+obj_129.Name = "5"
+obj_129.Parent = obj_2
+local obj_130 = Instance.new("UIStroke")
+obj_130.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_130.Color = Color3.fromRGB(99, 9, 2)
+obj_130.Thickness = 2
+obj_130.Parent = obj_129
 local obj_131 = Instance.new("LocalScript")
-obj_131.Name = "AnimationButton"
-obj_131.Parent = obj_1
-local obj_132 = Instance.new("TextButton")
-obj_132.AnchorPoint = Vector2.new(0, 0.5)
-obj_132.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-obj_132.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_132.BorderSizePixel = 0
-obj_132.Position = UDim2.new(0.004434589762240648, 40, 0.5, 0)
-obj_132.Size = UDim2.new(0, 51, 0, 51)
-obj_132.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
-obj_132.Text = ""
-obj_132.TextColor3 = Color3.fromRGB(0, 0, 0)
-obj_132.TextSize = 14
-obj_132.Name = "floating Button"
+obj_131.Name = "PagesManager"
+obj_131.Parent = obj_2
+local obj_132 = Instance.new("LocalScript")
+obj_132.Name = "AnimationButton"
 obj_132.Parent = obj_1
-local obj_133 = Instance.new("UIStroke")
-obj_133.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-obj_133.Color = Color3.fromRGB(255, 255, 255)
-obj_133.Thickness = 3
-obj_133.Parent = obj_132
-local obj_134 = Instance.new("UIGradient")
-obj_134.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
-obj_134.Rotation = -50
+local obj_133 = Instance.new("TextButton")
+obj_133.AnchorPoint = Vector2.new(0, 0.5)
+obj_133.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+obj_133.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_133.BorderSizePixel = 0
+obj_133.Position = UDim2.new(0.004434589762240648, 40, 0.5, 0)
+obj_133.Size = UDim2.new(0, 51, 0, 51)
+obj_133.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+obj_133.Text = ""
+obj_133.TextColor3 = Color3.fromRGB(0, 0, 0)
+obj_133.TextSize = 14
+obj_133.Name = "floating Button"
+obj_133.Parent = obj_1
+local obj_134 = Instance.new("UIStroke")
+obj_134.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+obj_134.Color = Color3.fromRGB(255, 255, 255)
+obj_134.Thickness = 3
 obj_134.Parent = obj_133
-local obj_135 = Instance.new("LocalScript")
+local obj_135 = Instance.new("UIGradient")
+obj_135.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.30809858441352844, Color3.fromRGB(4, 0, 0)), ColorSequenceKeypoint.new(1, Color3.fromRGB(99, 0, 0))})
+obj_135.Rotation = -50
 obj_135.Parent = obj_134
 local obj_136 = Instance.new("LocalScript")
-obj_136.Name = "Drag"
-obj_136.Parent = obj_132
-local obj_137 = Instance.new("ImageLabel")
-obj_137.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-obj_137.BorderColor3 = Color3.fromRGB(0, 0, 0)
-obj_137.BorderSizePixel = 0
-obj_137.Position = UDim2.new(0.06604961305856705, 0, 0.05882352963089943, 0)
-obj_137.Size = UDim2.new(0, 44, 0, 44)
-obj_137.Image = "rbxassetid://80933759596338"
-obj_137.Parent = obj_132
-local obj_138 = Instance.new("LocalScript")
-obj_138.Parent = obj_132
-local obj_139 = Instance.new("UICorner")
-obj_139.CornerRadius = UDim.new(0, 9)
-obj_139.Parent = obj_132
-local obj_140 = Instance.new("LocalScript")
-obj_140.Name = "EntradaHUD"
-obj_140.Parent = obj_1
+obj_136.Parent = obj_135
+local obj_137 = Instance.new("LocalScript")
+obj_137.Name = "Drag"
+obj_137.Parent = obj_133
+local obj_138 = Instance.new("ImageLabel")
+obj_138.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+obj_138.BorderColor3 = Color3.fromRGB(0, 0, 0)
+obj_138.BorderSizePixel = 0
+obj_138.Position = UDim2.new(0.06604961305856705, 0, 0.05882352963089943, 0)
+obj_138.Size = UDim2.new(0, 44, 0, 44)
+obj_138.Image = "rbxassetid://80933759596338"
+obj_138.Parent = obj_133
+local obj_139 = Instance.new("LocalScript")
+obj_139.Parent = obj_133
+local obj_140 = Instance.new("UICorner")
+obj_140.CornerRadius = UDim.new(0, 9)
+obj_140.Parent = obj_133
 local obj_141 = Instance.new("LocalScript")
-obj_141.Name = "TopBar"
+obj_141.Name = "EntradaHUD"
 obj_141.Parent = obj_1
+local obj_142 = Instance.new("LocalScript")
+obj_142.Name = "TopBar"
+obj_142.Parent = obj_1
 obj_1.Parent = game:GetService("CoreGui")
 task.spawn(function()
 	local script = obj_4
@@ -1458,27 +1460,45 @@ RunService.RenderStepped:Connect(function(dt)
 end)
 end)
 task.spawn(function()
-	local script = obj_60
----UI Gradient for BloxLuau 1.0.1
---put it in UIGradient.
+	local script = obj_56
+local URL_SCRIPT = "https://raw.githubusercontent.com/WanSeven-W67/Release-Script-/refs/heads/main/Super%20Blackhole%20Nasywan%20W7s"
 
-local RunService = game:GetService("RunService")
+local root = script.Parent
+if not root then return end
 
-local gradient = script.Parent
-if not gradient or not gradient:IsA("UIGradient") then return end
+local btn = root:IsA("GuiButton") and root or root:FindFirstChildWhichIsA("GuiButton", true)
+if not btn then return end
 
-local speed = 90 -- graus por segundo (aumente para girar mais rápido)
-local currentRotation = gradient.Rotation
+btn.Active = true
+local lock = false
 
-RunService.RenderStepped:Connect(function(dt)
-	if gradient and gradient.Parent then
-		currentRotation = (currentRotation + speed * dt) % 360
-		gradient.Rotation = currentRotation
-	end
-end)
+local function run()
+	if lock then return end
+	lock = true
+	task.delay(0.2, function()
+		lock = false
+	end)
+
+	if type(loadstring) ~= "function" then return end
+
+	task.spawn(function()
+		local ok, code = pcall(function()
+			return game:HttpGet(URL_SCRIPT, true)
+		end)
+		if ok and type(code) == "string" and code ~= "" then
+			local fn = loadstring(code)
+			if type(fn) == "function" then
+				pcall(fn)
+			end
+		end
+	end)
+end
+
+btn.MouseButton1Click:Connect(run)
+btn.Activated:Connect(run)
 end)
 task.spawn(function()
-	local script = obj_65
+	local script = obj_61
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -1499,6 +1519,26 @@ end)
 end)
 task.spawn(function()
 	local script = obj_66
+---UI Gradient for BloxLuau 1.0.1
+--put it in UIGradient.
+
+local RunService = game:GetService("RunService")
+
+local gradient = script.Parent
+if not gradient or not gradient:IsA("UIGradient") then return end
+
+local speed = 90 -- graus por segundo (aumente para girar mais rápido)
+local currentRotation = gradient.Rotation
+
+RunService.RenderStepped:Connect(function(dt)
+	if gradient and gradient.Parent then
+		currentRotation = (currentRotation + speed * dt) % 360
+		gradient.Rotation = currentRotation
+	end
+end)
+end)
+task.spawn(function()
+	local script = obj_67
 local Players = game:GetService("Players")
 local CoreGui = game:GetService("CoreGui")
 local TweenService = game:GetService("TweenService")
@@ -1766,7 +1806,7 @@ if blackholeBtn and blackholeBtn:IsA("GuiButton") then
 end
 end)
 task.spawn(function()
-	local script = obj_71
+	local script = obj_72
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -1786,27 +1826,7 @@ RunService.RenderStepped:Connect(function(dt)
 end)
 end)
 task.spawn(function()
-	local script = obj_76
----UI Gradient for BloxLuau 1.0.1
---put it in UIGradient.
-
-local RunService = game:GetService("RunService")
-
-local gradient = script.Parent
-if not gradient or not gradient:IsA("UIGradient") then return end
-
-local speed = 90 -- graus por segundo (aumente para girar mais rápido)
-local currentRotation = gradient.Rotation
-
-RunService.RenderStepped:Connect(function(dt)
-	if gradient and gradient.Parent then
-		currentRotation = (currentRotation + speed * dt) % 360
-		gradient.Rotation = currentRotation
-	end
-end)
-end)
-task.spawn(function()
-	local script = obj_85
+	local script = obj_77
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -1827,6 +1847,26 @@ end)
 end)
 task.spawn(function()
 	local script = obj_86
+---UI Gradient for BloxLuau 1.0.1
+--put it in UIGradient.
+
+local RunService = game:GetService("RunService")
+
+local gradient = script.Parent
+if not gradient or not gradient:IsA("UIGradient") then return end
+
+local speed = 90 -- graus por segundo (aumente para girar mais rápido)
+local currentRotation = gradient.Rotation
+
+RunService.RenderStepped:Connect(function(dt)
+	if gradient and gradient.Parent then
+		currentRotation = (currentRotation + speed * dt) % 360
+		gradient.Rotation = currentRotation
+	end
+end)
+end)
+task.spawn(function()
+	local script = obj_87
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UserInputService = game:GetService("UserInputService")
@@ -1834,28 +1874,58 @@ local UserInputService = game:GetService("UserInputService")
 local localPlayer = Players.LocalPlayer
 local container = script.Parent
 
-if not container then return end
+if not localPlayer or not container then return end
 
-local telekinesisButton = container:FindFirstChild("telekinesis", true)
+local function findButtonFuzzy(root, targetName)
+	local lowerTarget = string.lower(targetName)
+	local exact = root:FindFirstChild(targetName, true)
+	if exact and exact:IsA("GuiButton") then
+		return exact
+	end
+	for _, desc in ipairs(root:GetDescendants()) do
+		if desc:IsA("GuiButton") then
+			local n = string.lower(desc.Name)
+			local t = desc:IsA("TextButton") and string.lower(desc.Text) or ""
+			if string.find(n, lowerTarget, 1, true) or string.find(t, lowerTarget, 1, true) then
+				return desc
+			end
+		end
+	end
+	return nil
+end
+
+local function bindButton(btn, callback)
+	if not btn or not btn:IsA("GuiButton") then return end
+	btn.Active = true
+	local fired = false
+	local function trigger()
+		if fired then return end
+		fired = true
+		task.delay(0.15, function()
+			fired = false
+		end)
+		pcall(callback)
+	end
+	btn.MouseButton1Click:Connect(trigger)
+	btn.Activated:Connect(trigger)
+end
 
 local function runTelekinesisV5()
-	if not localPlayer then return end
-
 	local char = localPlayer.Character or localPlayer.CharacterAdded:Wait()
 	if not char then return end
 
-	local oldTool = localPlayer:FindFirstChild("Backpack") and localPlayer.Backpack:FindFirstChild("Telekinesis V5")
-	if oldTool then
-		oldTool:Destroy()
+	local backpack = localPlayer:FindFirstChild("Backpack") or localPlayer:WaitForChild("Backpack", 5)
+
+	if backpack then
+		local oldTool = backpack:FindFirstChild("Telekinesis V5")
+		if oldTool then oldTool:Destroy() end
 	end
 	local oldEquipped = char:FindFirstChild("Telekinesis V5")
-	if oldEquipped then
-		oldEquipped:Destroy()
-	end
+	if oldEquipped then oldEquipped:Destroy() end
 
-	local re = workspace
 	local sandbox = function(var, func)
-		local env = getfenv(func)
+		local okEnv, env = pcall(getfenv, func)
+		if not okEnv or not env then return func end
 		local newenv = setmetatable({}, {
 			__index = function(_, k)
 				if k == "script" then
@@ -1865,7 +1935,7 @@ local function runTelekinesisV5()
 				end
 			end,
 		})
-		setfenv(func, newenv)
+		pcall(setfenv, func, newenv)
 		return func
 	end
 
@@ -1873,19 +1943,27 @@ local function runTelekinesisV5()
 	local _Name = "Telekinesis V5"
 	local uis = UserInputService
 	local _Ins, _CF_new, _VTR_new = Instance.new, CFrame.new, Vector3.new
-	local mas = _Ins("Model", game:GetService("Lighting"))
-	local con = getfenv().sethiddenproperty
+	local lighting = game:GetService("Lighting")
+	local mas = _Ins("Model", lighting)
+
+	local con = nil
+	pcall(function()
+		local fenv = getfenv()
+		if fenv then
+			con = fenv.sethiddenproperty
+		end
+	end)
 
 	local Tool0 = _Ins("Tool")
 	local Part1 = _Ins("Part")
 	local Script2 = _Ins("Script")
 
-	local selectionbox = Instance.new("SelectionBox", char)
+	local selectionbox = Instance.new("SelectionBox")
 	selectionbox.LineThickness = 0.3
 	selectionbox.Color3 = Color3.fromRGB(255, 255, 255)
+	selectionbox.Parent = char
 
 	local LocalScript3 = _Ins("LocalScript")
-	re = RunService
 
 	Tool0.Name = _Name
 	Tool0.Parent = mas
@@ -1901,20 +1979,16 @@ local function runTelekinesisV5()
 	Part1.Rotation = _VTR_new(-180, 0, 0)
 	Part1.Color = Color3.new(0.972549, 0.972549, 0.972549)
 	Part1.Transparency = 1
-
-	local cam = re.RenderStepped
-	local w = task.wait
-
 	Part1.Size = _VTR_new(1, 1, 1)
 	Part1.BottomSurface = Enum.SurfaceType.Smooth
+	Part1.TopSurface = Enum.SurfaceType.Smooth
 	Part1.BrickColor = BrickColor.new("Institutional white")
 	Part1.Locked = true
 
+	local cam = RunService.RenderStepped
+	local w = task.wait
 	local speed = 31
 	local mb = uis.TouchEnabled
-
-	Part1.TopSurface = Enum.SurfaceType.Smooth
-	Part1.BrickColor = BrickColor.new("Institutional white")
 
 	Script2.Name = "LineConnect"
 	Script2.Parent = Tool0
@@ -1926,7 +2000,7 @@ local function runTelekinesisV5()
 	end)
 
 	cam:Connect(function()
-		if con then
+		if type(con) == "function" then
 			pcall(function()
 				con(localPlayer, changed, speed)
 			end)
@@ -1935,11 +2009,19 @@ local function runTelekinesisV5()
 
 	table.insert(cors, sandbox(Script2, function()
 		w()
-		local check = script.Part2
-		local part1 = script.Part1.Value
-		local part2 = script.Part2.Value
-		local parent = script.Par.Value
-		local color = script.Color
+		local check = script:FindFirstChild("Part2")
+		local part1Obj = script:FindFirstChild("Part1")
+		local part2Obj = script:FindFirstChild("Part2")
+		local parObj = script:FindFirstChild("Par")
+		local colorObj = script:FindFirstChild("Color")
+		if not check or not part1Obj or not part2Obj or not parObj or not colorObj then return end
+
+		local part1 = part1Obj.Value
+		local part2 = part2Obj.Value
+		local parent = parObj.Value
+		local color = colorObj.Value
+		if not part1 or not part2 or not parent or not color then return end
+
 		local line = _Ins("Part")
 		line.TopSurface = 0
 		line.BottomSurface = 0
@@ -1952,24 +2034,23 @@ local function runTelekinesisV5()
 		line.Size = _VTR_new(1, 1, 1)
 		local mesh = _Ins("BlockMesh")
 		mesh.Parent = line
+
 		while true do
 			if check.Value == nil then break end
-			if part1 == nil or part2 == nil or parent == nil then break end
-			if part1.Parent == nil or part2.Parent == nil then break end
-			if parent.Parent == nil then break end
+			if part1.Parent == nil or part2.Parent == nil or parent.Parent == nil then break end
 			local lv = _CF_new(part1.Position, part2.Position)
 			local dist = (part1.Position - part2.Position).magnitude
 			line.Parent = parent
-			line.BrickColor = color.Value.BrickColor
-			line.Reflectance = color.Value.Reflectance
-			line.Transparency = color.Value.Transparency
+			line.BrickColor = color.BrickColor
+			line.Reflectance = color.Reflectance
+			line.Transparency = color.Transparency
 			line.CFrame = _CF_new(part1.Position + lv.lookVector * dist / 2)
 			line.CFrame = _CF_new(line.Position, part2.Position)
 			mesh.Scale = _VTR_new(.25, .25, dist)
 			w()
 		end
-		line:Destroy()
-		script:Destroy()
+		pcall(function() line:Destroy() end)
+		pcall(function() script:Destroy() end)
 	end))
 
 	changed = "SimulationRadius"
@@ -1981,7 +2062,7 @@ local function runTelekinesisV5()
 	table.insert(cors, sandbox(LocalScript3, function()
 		w()
 		local tool = script.Parent
-		local lineconnect = tool.LineConnect
+		local lineconnect = tool:FindFirstChild("LineConnect")
 		local object = nil
 		local mousedown = false
 		local BP = _Ins("BodyPosition")
@@ -2000,17 +2081,18 @@ local function runTelekinesisV5()
 		mesh.MeshType = "Sphere"
 		mesh.Scale = _VTR_new(.7, .7, .7)
 		mesh.Parent = point
-		local handle = tool.Handle
-		local front = tool.Handle
-		local color = tool.Handle
+		local handle = tool:WaitForChild("Handle")
+		local front = handle
+		local color = handle
 		local objval = nil
 
-		local LineConnect = function(part1, part2, parent)
+		local LineConnect = function(pA, pB, parent)
+			if not lineconnect then return end
 			local p1 = _Ins("ObjectValue")
-			p1.Value = part1
+			p1.Value = pA
 			p1.Name = "Part1"
 			local p2 = _Ins("ObjectValue")
-			p2.Value = part2
+			p2.Value = pB
 			p2.Name = "Part2"
 			local par = _Ins("ObjectValue")
 			par.Value = parent
@@ -2018,14 +2100,14 @@ local function runTelekinesisV5()
 			local col = _Ins("ObjectValue")
 			col.Value = color
 			col.Name = "Color"
-			local s = lineconnect:clone()
+			local s = lineconnect:Clone()
 			s.Disabled = false
 			p1.Parent = s
 			p2.Parent = s
 			par.Parent = s
 			col.Parent = s
 			s.Parent = workspace
-			if part2 == object then
+			if pB == object then
 				objval = p2
 			end
 		end
@@ -2034,7 +2116,7 @@ local function runTelekinesisV5()
 			if mousedown == true then return end
 			mousedown = true
 			task.spawn(function()
-				local p = point:clone()
+				local p = point:Clone()
 				p.Parent = tool
 				LineConnect(front, p, workspace)
 				while mousedown == true do
@@ -2052,12 +2134,12 @@ local function runTelekinesisV5()
 					end
 					w()
 				end
-				p:Destroy()
+				pcall(function() p:Destroy() end)
 			end)
 			while mousedown == true do
 				if mouse.Target ~= nil then
 					local t = mouse.Target
-					if t.Anchored == false then
+					if t:IsA("BasePart") and t.Anchored == false then
 						object = t
 						selectionbox.Adornee = object
 						dist = (object.Position - front.Position).magnitude
@@ -2081,8 +2163,8 @@ local function runTelekinesisV5()
 			selectionbox.Adornee = nil
 		end
 
-		local onKeyDown = function(key, mouse)
-			local k = key:lower()
+		local onKeyDown = function(key)
+			local k = string.lower(tostring(key))
 			if k == "q" then
 				if dist and dist >= 5 then
 					dist = dist - 5
@@ -2151,15 +2233,15 @@ local function runTelekinesisV5()
 				if human.Health == 0 then
 					mousedown = false
 					BP.Parent = nil
-					point:Destroy()
-					tool:Destroy()
+					pcall(function() point:Destroy() end)
+					pcall(function() tool:Destroy() end)
 				end
 			end)
 			mouse.Button1Down:Connect(function() onButton1Down(mouse) end)
-			mouse.KeyDown:Connect(function(key) onKeyDown(key, mouse) end)
+			mouse.KeyDown:Connect(function(key) onKeyDown(key) end)
 			mouse.Icon = "rbxasset://textures\\GunCursor.png"
 			if mb then
-				uis.TouchLongPress:Connect(function() onKeyDown("y", mouse) end)
+				uis.TouchLongPress:Connect(function() onKeyDown("y") end)
 				uis.TouchEnded:Connect(function() mousedown = false end)
 			else
 				mouse.Button1Up:Connect(function() mousedown = false end)
@@ -2170,14 +2252,13 @@ local function runTelekinesisV5()
 		tool.Unequipped:Connect(function() mousedown = false end)
 	end))
 
-	local backpack = localPlayer:FindFirstChild("Backpack")
 	for _, v in ipairs(mas:GetChildren()) do
 		if backpack then
 			v.Parent = backpack
 		end
 		pcall(function() v:MakeJoints() end)
 	end
-	mas:Destroy()
+	pcall(function() mas:Destroy() end)
 
 	for _, v in ipairs(cors) do
 		task.spawn(function()
@@ -2186,12 +2267,18 @@ local function runTelekinesisV5()
 	end
 end
 
-if telekinesisButton and telekinesisButton:IsA("GuiButton") then
-	telekinesisButton.MouseButton1Click:Connect(runTelekinesisV5)
-end
+task.spawn(function()
+	local btn = findButtonFuzzy(container, "telekinesis")
+	local deadline = os.clock() + 5
+	while not btn and os.clock() < deadline do
+		task.wait(0.1)
+		btn = findButtonFuzzy(container, "telekinesis")
+	end
+	bindButton(btn, runTelekinesisV5)
+end)
 end)
 task.spawn(function()
-	local script = obj_91
+	local script = obj_92
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -2211,91 +2298,126 @@ RunService.RenderStepped:Connect(function(dt)
 end)
 end)
 task.spawn(function()
-	local script = obj_92
+	local script = obj_93
 local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
 
 local localPlayer = Players.LocalPlayer
 local container = script.Parent
 
-if not container then return end
-
-local tpToolBtn = container:FindFirstChild("TP Tool", true)
+if not localPlayer or not container then return end
 
 local toolName = "Tp tool(Equip to Click TP)"
+
+local function findButtonFuzzy(root, targetName)
+	local lowerTarget = string.lower(targetName)
+	local exact = root:FindFirstChild(targetName, true)
+	if exact and exact:IsA("GuiButton") then
+		return exact
+	end
+	for _, desc in ipairs(root:GetDescendants()) do
+		if desc:IsA("GuiButton") then
+			local n = string.lower(desc.Name)
+			local t = desc:IsA("TextButton") and string.lower(desc.Text) or ""
+			if string.find(n, lowerTarget, 1, true) or string.find(t, lowerTarget, 1, true) then
+				return desc
+			end
+		end
+	end
+	return nil
+end
+
+local function bindButton(btn, callback)
+	if not btn or not btn:IsA("GuiButton") then return end
+	btn.Active = true
+	local fired = false
+	local function trigger()
+		if fired then return end
+		fired = true
+		task.delay(0.15, function()
+			fired = false
+		end)
+		pcall(callback)
+	end
+	btn.MouseButton1Click:Connect(trigger)
+	btn.Activated:Connect(trigger)
+end
 
 local function clearOldTool()
 	local backpack = localPlayer:FindFirstChild("Backpack")
 	if backpack then
 		local old = backpack:FindFirstChild(toolName)
-		if old then
-			old:Destroy()
-		end
+		if old then old:Destroy() end
 	end
 
 	local char = localPlayer.Character
 	if char then
 		local oldEquipped = char:FindFirstChild(toolName)
-		if oldEquipped then
-			oldEquipped:Destroy()
-		end
+		if oldEquipped then oldEquipped:Destroy() end
+	end
+end
+
+local function teleportToPoint(worldPos)
+	local char = localPlayer.Character
+	local root = char and char:FindFirstChild("HumanoidRootPart")
+	if root and typeof(worldPos) == "Vector3" then
+		root.CFrame = CFrame.new(worldPos + Vector3.new(0, 2.5, 0))
 	end
 end
 
 local function giveTpTool()
-	if not localPlayer then return end
-
-	local okMouse, mouse = pcall(function()
-		return localPlayer:GetMouse()
-	end)
-	if not okMouse or not mouse then return end
-
 	clearOldTool()
 
 	local backpack = localPlayer:FindFirstChild("Backpack") or localPlayer:WaitForChild("Backpack", 5)
 	if not backpack then return end
+
+	local okMouse, mouse = pcall(function()
+		return localPlayer:GetMouse()
+	end)
 
 	local tool = Instance.new("Tool")
 	tool.RequiresHandle = false
 	tool.Name = toolName
 
 	tool.Activated:Connect(function()
-		local char = localPlayer.Character
-		local root = char and char:FindFirstChild("HumanoidRootPart")
-		if root and mouse and mouse.Hit then
-			local pos = mouse.Hit + Vector3.new(0, 2.5, 0)
-			root.CFrame = CFrame.new(pos.X, pos.Y, pos.Z)
+		if okMouse and mouse and mouse.Hit then
+			teleportToPoint(mouse.Hit.Position)
 		end
+	end)
+
+	UserInputService.TouchTap:Connect(function(touchPositions, gameProcessed)
+		if gameProcessed then return end
+		local char = localPlayer.Character
+		if not char or tool.Parent ~= char or #touchPositions == 0 then return end
+		local cam = workspace.CurrentCamera
+		if not cam then return end
+
+		local pos2D = touchPositions[1]
+		local ray = cam:ViewportPointToRay(pos2D.X, pos2D.Y)
+		local rp = RaycastParams.new()
+		rp.FilterDescendantsInstances = {char, cam}
+		rp.FilterType = Enum.RaycastFilterType.Exclude
+
+		local hit = workspace:Raycast(ray.Origin, ray.Direction * 5000, rp)
+		local targetPos = hit and hit.Position or (ray.Origin + ray.Direction * 5000)
+		teleportToPoint(targetPos)
 	end)
 
 	tool.Parent = backpack
 end
 
-if tpToolBtn and tpToolBtn:IsA("GuiButton") then
-	tpToolBtn.MouseButton1Click:Connect(giveTpTool)
-end
-end)
 task.spawn(function()
-	local script = obj_99
----UI Gradient for BloxLuau 1.0.1
---put it in UIGradient.
-
-local RunService = game:GetService("RunService")
-
-local gradient = script.Parent
-if not gradient or not gradient:IsA("UIGradient") then return end
-
-local speed = 90 -- graus por segundo (aumente para girar mais rápido)
-local currentRotation = gradient.Rotation
-
-RunService.RenderStepped:Connect(function(dt)
-	if gradient and gradient.Parent then
-		currentRotation = (currentRotation + speed * dt) % 360
-		gradient.Rotation = currentRotation
+	local btn = findButtonFuzzy(container, "TP Tool")
+	local deadline = os.clock() + 5
+	while not btn and os.clock() < deadline do
+		task.wait(0.1)
+		btn = findButtonFuzzy(container, "TP Tool")
 	end
+	bindButton(btn, giveTpTool)
 end)
 end)
 task.spawn(function()
-	local script = obj_105
+	local script = obj_100
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -2316,6 +2438,26 @@ end)
 end)
 task.spawn(function()
 	local script = obj_106
+---UI Gradient for BloxLuau 1.0.1
+--put it in UIGradient.
+
+local RunService = game:GetService("RunService")
+
+local gradient = script.Parent
+if not gradient or not gradient:IsA("UIGradient") then return end
+
+local speed = 90 -- graus por segundo (aumente para girar mais rápido)
+local currentRotation = gradient.Rotation
+
+RunService.RenderStepped:Connect(function(dt)
+	if gradient and gradient.Parent then
+		currentRotation = (currentRotation + speed * dt) % 360
+		gradient.Rotation = currentRotation
+	end
+end)
+end)
+task.spawn(function()
+	local script = obj_107
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 
@@ -2492,27 +2634,7 @@ if safeArenaBtn and safeArenaBtn:IsA("GuiButton") then
 end
 end)
 task.spawn(function()
-	local script = obj_111
----UI Gradient for BloxLuau 1.0.1
---put it in UIGradient.
-
-local RunService = game:GetService("RunService")
-
-local gradient = script.Parent
-if not gradient or not gradient:IsA("UIGradient") then return end
-
-local speed = 90 -- graus por segundo (aumente para girar mais rápido)
-local currentRotation = gradient.Rotation
-
-RunService.RenderStepped:Connect(function(dt)
-	if gradient and gradient.Parent then
-		currentRotation = (currentRotation + speed * dt) % 360
-		gradient.Rotation = currentRotation
-	end
-end)
-end)
-task.spawn(function()
-	local script = obj_119
+	local script = obj_112
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -2533,6 +2655,26 @@ end)
 end)
 task.spawn(function()
 	local script = obj_120
+---UI Gradient for BloxLuau 1.0.1
+--put it in UIGradient.
+
+local RunService = game:GetService("RunService")
+
+local gradient = script.Parent
+if not gradient or not gradient:IsA("UIGradient") then return end
+
+local speed = 90 -- graus por segundo (aumente para girar mais rápido)
+local currentRotation = gradient.Rotation
+
+RunService.RenderStepped:Connect(function(dt)
+	if gradient and gradient.Parent then
+		currentRotation = (currentRotation + speed * dt) % 360
+		gradient.Rotation = currentRotation
+	end
+end)
+end)
+task.spawn(function()
+	local script = obj_121
 local button = script.Parent
 if not button or not button:IsA("GuiButton") then return end
 
@@ -2608,7 +2750,7 @@ button.MouseButton1Click:Connect(function()
 end)
 end)
 task.spawn(function()
-	local script = obj_125
+	local script = obj_126
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -2628,7 +2770,7 @@ RunService.RenderStepped:Connect(function(dt)
 end)
 end)
 task.spawn(function()
-	local script = obj_126
+	local script = obj_127
 local TweenService = game:GetService("TweenService")
 
 local button = script.Parent
@@ -2693,7 +2835,7 @@ button.MouseButton1Click:Connect(function()
 end)
 end)
 task.spawn(function()
-	local script = obj_130
+	local script = obj_131
 local mainFrame = script.Parent
 local pagesFolder = mainFrame and mainFrame:FindFirstChild("Pages", true)
 
@@ -2740,7 +2882,7 @@ end
 showPage("Main")
 end)
 task.spawn(function()
-	local script = obj_131
+	local script = obj_132
 local TweenService = game:GetService("TweenService")
 
 local ESCALA_HOVER = 1.06
@@ -2868,7 +3010,7 @@ end
 gui.DescendantAdded:Connect(conectar)
 end)
 task.spawn(function()
-	local script = obj_135
+	local script = obj_136
 ---UI Gradient for BloxLuau 1.0.1
 --put it in UIGradient.
 
@@ -2888,7 +3030,7 @@ RunService.RenderStepped:Connect(function(dt)
 end)
 end)
 task.spawn(function()
-	local script = obj_136
+	local script = obj_137
 ---Drag Script by BloxLuau 1.0.1
 ---WARN:
 ---use it for frames, it not work for textbuttons,textlabel etc.
@@ -2947,7 +3089,7 @@ end)
 
 end)
 task.spawn(function()
-	local script = obj_138
+	local script = obj_139
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 
@@ -2983,32 +3125,31 @@ local function isProtected(obj)
 	if obj:IsDescendantOf(btn) or btn:IsDescendantOf(obj) then
 		return true
 	end
-	if obj.Name == NOME_TOPBAR then
+	if menuFrame:IsDescendantOf(obj) or obj:IsDescendantOf(menuFrame) then
 		return true
 	end
-	local ancestor = obj.Parent
-	while ancestor and ancestor ~= gui do
-		if ancestor.Name == NOME_TOPBAR then
+	if obj.Name == NOME_TOPBAR or obj:IsDescendantOf(gui:FindFirstChild(NOME_TOPBAR, true) or obj) then
+		local top = gui:FindFirstChild(NOME_TOPBAR, true)
+		if top and (obj == top or obj:IsDescendantOf(top)) then
 			return true
 		end
-		ancestor = ancestor.Parent
 	end
 	return false
 end
 
-local function hideOtherInScreenGui()
+local function hideOtherTopLevelInGui()
 	table.clear(savedVisibility)
-	for _, desc in ipairs(gui:GetDescendants()) do
-		if desc:IsA("GuiObject") and not isProtected(desc) then
-			if desc.Visible then
-				savedVisibility[desc] = true
-				desc.Visible = false
+	for _, child in ipairs(gui:GetChildren()) do
+		if child:IsA("GuiObject") and not isProtected(child) then
+			if child.Visible then
+				savedVisibility[child] = true
+				child.Visible = false
 			end
 		end
 	end
 end
 
-local function restoreOtherInScreenGui()
+local function restoreOtherTopLevelInGui()
 	for obj, wasVisible in pairs(savedVisibility) do
 		if wasVisible and obj and obj.Parent and obj:IsA("GuiObject") then
 			obj.Visible = true
@@ -3019,11 +3160,11 @@ end
 
 local function setMenuState(abrir)
 	if abrir then
-		hideOtherInScreenGui()
+		hideOtherTopLevelInGui()
 		menuFrame.Visible = true
 	else
 		menuFrame.Visible = false
-		restoreOtherInScreenGui()
+		restoreOtherTopLevelInGui()
 	end
 end
 
@@ -3074,7 +3215,7 @@ btn.MouseButton1Click:Connect(function()
 end)
 end)
 task.spawn(function()
-	local script = obj_140
+	local script = obj_141
 local TweenService = game:GetService("TweenService")
 
 -- ===== CONFIGURAÇÕES =====
@@ -3116,7 +3257,7 @@ for i, obj in ipairs(alvos) do
 end
 end)
 task.spawn(function()
-	local script = obj_141
+	local script = obj_142
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local Stats = game:GetService("Stats")
